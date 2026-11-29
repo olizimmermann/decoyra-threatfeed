@@ -1,11 +1,11 @@
 [
  {
   "id": "b8b7f32135",
-  "addresses": 354,
-  "events": 737,
+  "addresses": 336,
+  "events": 699,
   "agents": 18,
-  "first_seen": 1795303971.0962806,
-  "last_seen": 1795884535.7739496,
+  "first_seen": 1795324378.147139,
+  "last_seen": 1795907364.8361537,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -20,37 +20,37 @@
   "countries": [
    {
     "cc": "IN",
-    "n": 121
+    "n": 115
    },
    {
     "cc": "AR",
-    "n": 57
+    "n": 58
    },
    {
     "cc": "BR",
-    "n": 40
+    "n": 35
    },
    {
     "cc": "MZ",
-    "n": 26
+    "n": 25
    },
    {
     "cc": "TH",
-    "n": 22
+    "n": 23
    }
   ],
   "networks": [
    {
     "network": "AS9829 Bharat Sanchar Nigam Ltd",
-    "n": 98
+    "n": 93
    },
    {
     "network": "AS10617 SION S.A",
-    "n": 44
+    "n": 45
    },
    {
     "network": "AS30619 TMCEL - Mocambique Telecom, SA",
-    "n": 26
+    "n": 25
    }
   ],
   "sample_addresses": [
@@ -63,11 +63,11 @@
  },
  {
   "id": "a068404a02",
-  "addresses": 277,
-  "events": 352,
+  "addresses": 293,
+  "events": 381,
   "agents": 1,
   "first_seen": 1795734861.0823727,
-  "last_seen": 1795896927.2506704,
+  "last_seen": 1795913598.320166,
   "tags": [
    "open-proxy-test"
   ],
@@ -81,22 +81,22 @@
   "countries": [
    {
     "cc": "RU",
-    "n": 75
+    "n": 78
    },
    {
     "cc": "IN",
-    "n": 25
+    "n": 26
    },
    {
     "cc": "EG",
-    "n": 19
+    "n": 22
    },
    {
     "cc": "PK",
     "n": 16
    },
    {
-    "cc": "UA",
+    "cc": "ID",
     "n": 8
    }
   ],
@@ -107,7 +107,7 @@
    },
    {
     "network": "AS8452 TE-AS",
-    "n": 12
+    "n": 14
    },
    {
     "network": "AS17557 Pakistan Telecommuication company limited",
@@ -124,11 +124,11 @@
  },
  {
   "id": "b7653d1284",
-  "addresses": 129,
-  "events": 133,
+  "addresses": 128,
+  "events": 131,
   "agents": 18,
-  "first_seen": 1795305631.0272827,
-  "last_seen": 1795891743.2430885,
+  "first_seen": 1795323768.161558,
+  "last_seen": 1795902661.3469741,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -143,7 +143,7 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 96
+    "n": 95
    },
    {
     "cc": "CN",
@@ -165,11 +165,11 @@
   "networks": [
    {
     "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 52
+    "n": 50
    },
    {
     "network": "AS138423 CMPak Limited",
-    "n": 13
+    "n": 15
    },
    {
     "network": "AS4837 CHINA UNICOM China169 Backbone",
@@ -226,10 +226,10 @@
  {
   "id": "0637e74295",
   "addresses": 98,
-  "events": 195,
+  "events": 198,
   "agents": 18,
-  "first_seen": 1795318823.626695,
-  "last_seen": 1795894381.962808,
+  "first_seen": 1795327372.9755018,
+  "last_seen": 1795910864.6775498,
   "tags": [
    "env-secrets"
   ],
@@ -254,11 +254,11 @@
     "n": 9
    },
    {
-    "cc": "DE",
-    "n": 8
+    "cc": "TW",
+    "n": 7
    },
    {
-    "cc": "TW",
+    "cc": "KR",
     "n": 7
    }
   ],
@@ -282,11 +282,11 @@
  },
  {
   "id": "056f900063",
-  "addresses": 96,
-  "events": 502,
+  "addresses": 93,
+  "events": 498,
   "agents": 18,
-  "first_seen": 1795305767.9434009,
-  "last_seen": 1795890112.0856366,
+  "first_seen": 1795325516.911527,
+  "last_seen": 1795914166.8783896,
   "tags": [
    "llm-endpoint"
   ],
@@ -300,7 +300,7 @@
   "countries": [
    {
     "cc": "US",
-    "n": 35
+    "n": 33
    },
    {
     "cc": "NL",
@@ -379,11 +379,75 @@
   ]
  },
  {
+  "id": "8d12579c3c",
+  "addresses": 57,
+  "events": 57,
+  "agents": 17,
+  "first_seen": 1795323444.7778325,
+  "last_seen": 1795912572.3825226,
+  "tags": [
+   "command-injection",
+   "cve-2024-12847"
+  ],
+  "cves": [
+   "CVE-2024-12847"
+  ],
+  "patterns": [
+   {
+    "id": 130316,
+    "pattern": "GET /setup.cgi?cmd=&curpath=&currentsetting.htm=&next_file=&todo= [url: cve-2024-12847, command-injection]"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "PK",
+    "n": 41
+   },
+   {
+    "cc": "CN",
+    "n": 13
+   },
+   {
+    "cc": "SE",
+    "n": 1
+   },
+   {
+    "cc": "RU",
+    "n": 1
+   },
+   {
+    "cc": "IR",
+    "n": 1
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS9541 Cyber Internet Services (Private) Limited",
+    "n": 27
+   },
+   {
+    "network": "AS4837 CHINA UNICOM China169 Backbone",
+    "n": 9
+   },
+   {
+    "network": "AS142647 Nasstec Airnet Networks Private Limited",
+    "n": 3
+   }
+  ],
+  "sample_addresses": [
+   "103.18.14.245",
+   "103.244.172.255",
+   "103.244.172.66",
+   "103.26.82.13",
+   "103.26.86.181"
+  ]
+ },
+ {
   "id": "509f68251a",
-  "addresses": 58,
-  "events": 84,
+  "addresses": 56,
+  "events": 81,
   "agents": 16,
-  "first_seen": 1795313336.7760842,
+  "first_seen": 1795323903.1600928,
   "last_seen": 1795479371.7860582,
   "tags": [
    "cve-2025-3248"
@@ -404,11 +468,11 @@
    },
    {
     "cc": "IN",
-    "n": 9
+    "n": 8
    },
    {
     "cc": "DE",
-    "n": 6
+    "n": 5
    },
    {
     "cc": "RU",
@@ -434,84 +498,20 @@
    }
   ],
   "sample_addresses": [
-   "103.31.41.78",
    "109.172.55.113",
    "123.249.80.181",
    "126.143.218.66",
-   "13.203.215.40"
-  ]
- },
- {
-  "id": "8d12579c3c",
-  "addresses": 57,
-  "events": 57,
-  "agents": 17,
-  "first_seen": 1795292513.2296648,
-  "last_seen": 1795875758.4555042,
-  "tags": [
-   "command-injection",
-   "cve-2024-12847"
-  ],
-  "cves": [
-   "CVE-2024-12847"
-  ],
-  "patterns": [
-   {
-    "id": 130316,
-    "pattern": "GET /setup.cgi?cmd=&curpath=&currentsetting.htm=&next_file=&todo= [url: cve-2024-12847, command-injection]"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "PK",
-    "n": 43
-   },
-   {
-    "cc": "CN",
-    "n": 11
-   },
-   {
-    "cc": "SE",
-    "n": 1
-   },
-   {
-    "cc": "RU",
-    "n": 1
-   },
-   {
-    "cc": "IR",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 26
-   },
-   {
-    "network": "AS4837 CHINA UNICOM China169 Backbone",
-    "n": 7
-   },
-   {
-    "network": "AS142647 Nasstec Airnet Networks Private Limited",
-    "n": 3
-   }
-  ],
-  "sample_addresses": [
-   "103.152.100.74",
-   "103.18.14.245",
-   "103.198.154.141",
-   "103.244.172.255",
-   "103.244.172.66"
+   "13.203.215.40",
+   "142.93.63.190"
   ]
  },
  {
   "id": "e9afe62248",
-  "addresses": 50,
-  "events": 50,
+  "addresses": 52,
+  "events": 52,
   "agents": 16,
-  "first_seen": 1795292980.2577636,
-  "last_seen": 1795891753.7001538,
+  "first_seen": 1795313272.0697243,
+  "last_seen": 1795909553.7878604,
   "tags": [
    "command-injection",
    "cve-2018-10561",
@@ -529,11 +529,11 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 32
+    "n": 33
    },
    {
     "cc": "CN",
-    "n": 6
+    "n": 7
    },
    {
     "cc": "IN",
@@ -551,32 +551,32 @@
   "networks": [
    {
     "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 20
+    "n": 21
    },
    {
     "network": "AS4837 CHINA UNICOM China169 Backbone",
     "n": 3
    },
    {
-    "network": "AS138423 CMPak Limited",
+    "network": "AS4134 Chinanet",
     "n": 3
    }
   ],
   "sample_addresses": [
-   "101.53.224.56",
    "101.53.225.13",
    "101.53.255.1",
    "103.137.69.196",
-   "103.152.100.73"
+   "103.152.100.73",
+   "103.174.243.203"
   ]
  },
  {
   "id": "5735229163",
   "addresses": 36,
-  "events": 530,
+  "events": 585,
   "agents": 14,
-  "first_seen": 1795314738.8835185,
-  "last_seen": 1795896277.449925,
+  "first_seen": 1795359192.8472364,
+  "last_seen": 1795915185.6690207,
   "tags": [
    "open-proxy-test"
   ],
@@ -632,65 +632,12 @@
   ]
  },
  {
-  "id": "675d4c474c",
-  "addresses": 33,
-  "events": 34,
-  "agents": 18,
-  "first_seen": 1795310844.1989868,
-  "last_seen": 1795621550.2085135,
-  "tags": [
-   "open-proxy-test"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 30605,
-    "pattern": "CONNECT /"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 12
-   },
-   {
-    "cc": "GB",
-    "n": 5
-   },
-   {
-    "cc": "SG",
-    "n": 4
-   },
-   {
-    "cc": "NL",
-    "n": 4
-   },
-   {
-    "cc": "DE",
-    "n": 4
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS14061 DigitalOcean, LLC",
-    "n": 33
-   }
-  ],
-  "sample_addresses": [
-   "104.236.196.225",
-   "138.68.179.161",
-   "138.68.92.235",
-   "139.59.44.121",
-   "142.93.155.200"
-  ]
- },
- {
   "id": "7d8e266a42",
   "addresses": 33,
-  "events": 359,
+  "events": 363,
   "agents": 17,
-  "first_seen": 1795309865.984634,
-  "last_seen": 1795890836.8495886,
+  "first_seen": 1795337144.9475417,
+  "last_seen": 1795904261.4388692,
   "tags": [
    "cve-2025-55182"
   ],
@@ -709,11 +656,11 @@
     "n": 10
    },
    {
-    "cc": "FR",
-    "n": 4
+    "cc": "CN",
+    "n": 5
    },
    {
-    "cc": "CN",
+    "cc": "FR",
     "n": 4
    },
    {
@@ -728,7 +675,7 @@
   "networks": [
    {
     "network": "AS45090 Shenzhen Tencent Computer Systems Company Limite",
-    "n": 4
+    "n": 5
    },
    {
     "network": "AS51167 Contabo GmbH",
@@ -794,11 +741,11 @@
  },
  {
   "id": "850baeb19e",
-  "addresses": 29,
-  "events": 49,
+  "addresses": 30,
+  "events": 51,
   "agents": 14,
   "first_seen": 1795379139.722042,
-  "last_seen": 1795807860.2842126,
+  "last_seen": 1795896972.9843228,
   "tags": [
    "llm-endpoint"
   ],
@@ -958,9 +905,9 @@
  {
   "id": "a555128e77",
   "addresses": 27,
-  "events": 194,
+  "events": 191,
   "agents": 18,
-  "first_seen": 1795309261.7936103,
+  "first_seen": 1795334057.2409124,
   "last_seen": 1795878078.2143543,
   "tags": [
    "git-exposure"
@@ -1017,66 +964,65 @@
   ]
  },
  {
-  "id": "2b6c8e8583",
+  "id": "594aa66b6d",
   "addresses": 26,
-  "events": 491,
-  "agents": 17,
-  "first_seen": 1795296454.1761467,
-  "last_seen": 1795893432.3056607,
+  "events": 26,
+  "agents": 12,
+  "first_seen": 1795314096.0732718,
+  "last_seen": 1795913805.0678174,
   "tags": [
-   "cve-2025-30208"
+   "command-injection",
+   "iot-router"
   ],
-  "cves": [
-   "CVE-2025-30208"
-  ],
+  "cves": [],
   "patterns": [
    {
-    "id": 13906,
-    "pattern": "GET /@fs/etc/passwd?raw??="
+    "id": 59737,
+    "pattern": "POST /hnap1/ [header: command-injection]"
    }
   ],
   "countries": [
    {
+    "cc": "PK",
+    "n": 18
+   },
+   {
     "cc": "CN",
-    "n": 11
-   },
-   {
-    "cc": "US",
-    "n": 7
-   },
-   {
-    "cc": "FR",
     "n": 3
    },
    {
-    "cc": "VN",
+    "cc": "BR",
+    "n": 2
+   },
+   {
+    "cc": "US",
     "n": 1
    },
    {
-    "cc": "JP",
+    "cc": "RU",
     "n": 1
    }
   ],
   "networks": [
    {
-    "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
-    "n": 6
+    "network": "AS9541 Cyber Internet Services (Private) Limited",
+    "n": 10
    },
    {
-    "network": "AS51167 Contabo GmbH",
+    "network": "AS4837 CHINA UNICOM China169 Backbone",
     "n": 3
    },
    {
-    "network": "AS45090 Shenzhen Tencent Computer Systems Company Limite",
-    "n": 3
+    "network": "AS8615 Central Telegraph\" Public Joint-stock Company",
+    "n": 1
    }
   ],
   "sample_addresses": [
-   "1.117.60.58",
-   "103.109.187.199",
-   "106.55.39.200",
-   "111.229.252.90",
-   "117.72.147.15"
+   "103.213.112.220",
+   "103.66.148.149",
+   "110.38.250.194",
+   "111.92.152.78",
+   "122.97.209.86"
   ]
  },
  {
@@ -1130,6 +1076,69 @@
    "138.68.84.118",
    "139.59.214.243",
    "143.198.73.73"
+  ]
+ },
+ {
+  "id": "2b6c8e8583",
+  "addresses": 23,
+  "events": 471,
+  "agents": 17,
+  "first_seen": 1795311163.719928,
+  "last_seen": 1795893432.3056607,
+  "tags": [
+   "cve-2025-30208"
+  ],
+  "cves": [
+   "CVE-2025-30208"
+  ],
+  "patterns": [
+   {
+    "id": 13906,
+    "pattern": "GET /@fs/etc/passwd?raw??="
+   }
+  ],
+  "countries": [
+   {
+    "cc": "CN",
+    "n": 9
+   },
+   {
+    "cc": "US",
+    "n": 7
+   },
+   {
+    "cc": "FR",
+    "n": 3
+   },
+   {
+    "cc": "VN",
+    "n": 1
+   },
+   {
+    "cc": "ID",
+    "n": 1
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
+    "n": 6
+   },
+   {
+    "network": "AS51167 Contabo GmbH",
+    "n": 3
+   },
+   {
+    "network": "AS14061 DigitalOcean, LLC",
+    "n": 3
+   }
+  ],
+  "sample_addresses": [
+   "1.117.60.58",
+   "103.109.187.199",
+   "111.229.252.90",
+   "120.79.2.122",
+   "123.253.54.53"
   ]
  }
 ]

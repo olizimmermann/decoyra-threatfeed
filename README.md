@@ -9,19 +9,19 @@ Project homepage: **https://decoyra.net**
 <!-- stats:start -->
 | | |
 |---|---|
-| updated utc | 2026-11-28T20:17:46Z |
-| blocked now | 1445 |
+| updated utc | 2026-11-29T01:24:20Z |
+| blocked now | 1426 |
 | blocked ipv6 | 0 |
-| collapsed entries | 1260 |
-| blocked 7d | 5529 |
-| blocked 30d | 9088 |
-| urls | 212 |
-| hosts | 163 |
+| collapsed entries | 1247 |
+| blocked 7d | 5395 |
+| blocked 30d | 9221 |
+| urls | 219 |
+| hosts | 168 |
 | sha256 | 60 |
 | cves 7d | 55 |
 | cves kev | 35 |
 | campaigns 7d | 20 |
-| suricata rules | 433 |
+| suricata rules | 491 |
 <!-- stats:end -->
 
 ## Lists
