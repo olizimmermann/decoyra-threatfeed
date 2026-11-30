@@ -2,7 +2,6 @@
 # Payload and callback URLs attackers told the honeypots to fetch, last 7 days. Shell glue cut off;
 # proxy-check, benign, internal and single-address domains left out (see iocs.csv).
 http://100.10.4.112:53390/Mozi.m
-http://100.10.4.86:49858/Mozi.m
 http://100.20.2.180:52242/Mozi.a
 http://101.53.224.208:34172/Mozi.a
 http://101.53.225.13:53352/Mozi.m
@@ -21,6 +20,7 @@ http://103.191.118.187:58816/Mozi.m
 http://103.244.172.66:54395/Mozi.m
 http://103.26.86.181:48887/Mozi.m
 http://103.26.86.81:59699/Mozi.a
+http://103.60.198.210:49042/Mozi.m
 http://103.66.148.217:47622/Mozi.m
 http://103.66.148.218:37248/Mozi.m
 http://103.66.148.250:52330/Mozi.m
@@ -30,8 +30,6 @@ http://103.82.121.30:51599/Mozi.m
 http://103.99.196.0:34773/Mozi.a
 http://103.99.196.3:57134/Mozi.a
 http://105.198.0.18:51679/Mozi.a
-http://105.224.75.116:35047/Mozi.a
-http://110.38.12.232:45447/Mozi.m
 http://110.38.15.40:34711/Mozi.m
 http://110.38.240.108:34864/Mozi.m
 http://111.92.153.186:47948/Mozi.m
@@ -40,18 +38,21 @@ http://112.248.102.140:53028/Mozi.m
 http://115.201.67.83:38064/Mozi.m
 http://115.48.163.236:58792/Mozi.m
 http://119.117.95.218:33195/Mozi.m
-http://119.152.228.227:42209/Mozi.m
 http://119.184.63.8:59690/Mozi.m
 http://119.30.116.228:56736/Mozi.m
 http://119.73.19.195:39216/Mozi.m
+http://119.73.8.197:47911/Mozi.m
 http://12.55.3.57:56732/Mozi.m
 http://120.84.212.92:47094/Mozi.a
 http://122.99.54.19:35870/Mozi.m
 http://123.11.13.132:49309/Mozi.m
 http://123.14.120.86:49375/Mozi.m
+http://124.29.214.214:57531/Mozi.m
 http://124.29.221.111:45314/Mozi.m
 http://124.29.221.118:38447/Mozi.m
+http://124.29.224.193:59902/Mozi.m
 http://124.29.247.224:43287/Mozi.a
+http://137.59.218.182:58169/Mozi.a
 http://139.135.41.134:48010/Mozi.m
 http://139.135.41.56:60041/Mozi.m
 http://139.135.43.246:34131/Mozi.a
@@ -101,13 +102,11 @@ http://153.117.68.174:57849/Mozi.m
 http://153.117.69.210:48533/Mozi.m
 http://153.117.70.67:38739/Mozi.m
 http://153.117.79.161:47136/Mozi.m
-http://153.117.79.60:37868/Mozi.m
 http://153.117.9.3:34713/Mozi.m
 http://160.119.66.206/bins/net
 http://161.118.210.55:8443/deploy.sh
 http://161.118.210.55:8443/deploy.sh?token=FfS7aIWXg3XZuMO
 http://161.118.210.55:8443/n?t=ib1ct6
-http://172.168.171.117:39758/Mozi.m
 http://175.107.205.37:45788/Mozi.m
 http://175.107.208.226:51571/Mozi.m
 http://175.107.214.162:46512/Mozi.m
@@ -131,10 +130,8 @@ http://196.251.121.142/a3f8d2/kaizen.mpsl_r1_srv
 http://196.251.121.142/a3f8d2/kaizen.x86
 http://196.251.121.142/a3f8d2/kaizen.x86_64
 http://198.144.179.82:80/1.sh
-http://2.57.122.103:28080/rsc?id=04a9b2a723a03399&h=3d73353d
 http://202.141.230.214:55689/Mozi.m
 http://202.141.230.214:58336/Mozi.m
-http://202.163.102.173:36302/Mozi.m
 http://202.163.81.27:56638/Mozi.m
 http://202.47.51.110:55253/Mozi.m
 http://202.47.52.16:60711/Mozi.a
@@ -147,6 +144,7 @@ http://223.123.34.170:38920/Mozi.m
 http://223.123.34.202:56947/Mozi.m
 http://223.123.34.64:38107/Mozi.m
 http://223.123.35.169:47189/Mozi.a
+http://223.123.47.177:43546/Mozi.m
 http://223.123.71.125:43158/Mozi.a
 http://223.123.71.165:47642/Mozi.m
 http://27.44.145.79:38197/Mozi.a
@@ -164,7 +162,6 @@ http://43.228.157.59:38243/CB_18fbd5424f8808bc
 http://43.228.157.59:38243/CB_18fbd5424fecb94a
 http://43.228.157.59:38243/CB_18fbd5424ff1f561
 http://43.228.157.59:38243/CB_18fbd5424ff1f561&ipv=0
-http://43.230.94.185:44836/Mozi.m
 http://43.252.159.79:50234/Mozi.a
 http://45.156.87.102/s
 http://45.156.87.102:8080/s
@@ -192,8 +189,6 @@ http://72.255.19.225:52944/Mozi.m
 http://72.255.32.84:44141/Mozi.a
 http://72.255.32.90:59798/Mozi.a
 http://72.255.33.40:54082/Mozi.a
-http://77.239.124.181/b
-http://77.239.124.181:8080/b
 http://77.239.124.181:9052/b
 http://77.239.124.195:9999/wget.sh
 http://77.53.43.236:43689/Mozi.a
@@ -203,7 +198,6 @@ http://80.78.22.219/agent-aarch64.gz
 http://80.78.22.219/agent.gz
 http://81.236.208.117:48979/Mozi.m
 http://84.75.243.9/bins/horizon.mpsl
-http://91.92.40.4:80/kla.sh
 http://99.154.56.170:47366/Mozi.m
 http://a7x.overflow.biz/hachk.php
 http://ajax.googleapis.com/ajax/libs/jquerymobile/1.4.5/jquery.mobile.min.css
@@ -220,8 +214,6 @@ http://yastatic.net/bootstrap/3.3.6/css/bootstrap.min.css
 https://207.148.102.22/avi/avigui/
 https://207.148.102.22:8000/avi/avigui/
 https://207.148.102.22:8080/avi/avigui/
-https://207.148.102.22:8443/avi/avigui/
 https://217.60.102.5/sh
 https://68.164.17.29/dota3.tar.gz
-https://77.239.124.181/b
 https://velogam.com/wp-admin&wp-submit=&testcookie=1
