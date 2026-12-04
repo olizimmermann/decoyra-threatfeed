@@ -4,8 +4,8 @@
   "addresses": 529,
   "events": 794,
   "agents": 1,
-  "first_seen": 1795918918.7685635,
-  "last_seen": 1796314968.196293,
+  "first_seen": 1795953544.0371497,
+  "last_seen": 1796338360.2634866,
   "tags": [
    "open-proxy-test"
   ],
@@ -19,37 +19,37 @@
   "countries": [
    {
     "cc": "RU",
-    "n": 62
+    "n": 67
    },
    {
     "cc": "IN",
-    "n": 50
+    "n": 47
    },
    {
     "cc": "EG",
-    "n": 36
+    "n": 34
    },
    {
     "cc": "PK",
-    "n": 30
+    "n": 29
    },
    {
     "cc": "NG",
-    "n": 19
+    "n": 21
    }
   ],
   "networks": [
    {
     "network": "AS8452 TE-AS",
-    "n": 26
-   },
-   {
-    "network": "AS24560 Bharti Airtel Limited",
-    "n": 13
+    "n": 24
    },
    {
     "network": "AS17557 Pakistan Telecommuication company limited",
     "n": 13
+   },
+   {
+    "network": "AS24560 Bharti Airtel Limited",
+    "n": 12
    }
   ],
   "sample_addresses": [
@@ -61,65 +61,12 @@
   ]
  },
  {
-  "id": "0637e74295",
-  "addresses": 76,
-  "events": 121,
-  "agents": 18,
-  "first_seen": 1795920503.3707023,
-  "last_seen": 1796308864.5338778,
-  "tags": [
-   "env-secrets"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 107,
-    "pattern": "GET /config.json"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 19
-   },
-   {
-    "cc": "GB",
-    "n": 10
-   },
-   {
-    "cc": "NG",
-    "n": 6
-   },
-   {
-    "cc": "KR",
-    "n": 6
-   },
-   {
-    "cc": "HK",
-    "n": 6
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "n": 76
-   }
-  ],
-  "sample_addresses": [
-   "101.36.107.65",
-   "101.36.114.222",
-   "101.36.114.4",
-   "101.36.97.70",
-   "104.218.164.117"
-  ]
- },
- {
   "id": "b7653d1284",
-  "addresses": 75,
-  "events": 77,
+  "addresses": 82,
+  "events": 84,
   "agents": 18,
-  "first_seen": 1795928363.9984682,
-  "last_seen": 1796314019.0332134,
+  "first_seen": 1795953537.506012,
+  "last_seen": 1796369580.4932196,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -134,54 +81,146 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 54
+    "n": 58
    },
    {
     "cc": "CN",
-    "n": 8
-   },
-   {
-    "cc": "IN",
-    "n": 4
+    "n": 10
    },
    {
     "cc": "SE",
+    "n": 3
+   },
+   {
+    "cc": "RU",
     "n": 2
    },
    {
-    "cc": "GE",
+    "cc": "IN",
     "n": 2
    }
   ],
   "networks": [
    {
     "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 32
+    "n": 31
    },
    {
     "network": "AS4837 CHINA UNICOM China169 Backbone",
-    "n": 8
+    "n": 10
    },
    {
     "network": "AS138423 CMPak Limited",
-    "n": 6
+    "n": 8
    }
   ],
   "sample_addresses": [
    "101.53.225.20",
+   "101.53.225.84",
    "101.53.235.8",
-   "103.170.85.73",
    "103.176.16.21",
-   "103.176.16.64"
+   "103.179.240.181"
+  ]
+ },
+ {
+  "id": "0637e74295",
+  "addresses": 81,
+  "events": 133,
+  "agents": 18,
+  "first_seen": 1795953989.6188,
+  "last_seen": 1796366946.0816197,
+  "tags": [
+   "env-secrets"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 107,
+    "pattern": "GET /config.json"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 18
+   },
+   {
+    "cc": "GB",
+    "n": 9
+   },
+   {
+    "cc": "NG",
+    "n": 7
+   },
+   {
+    "cc": "KR",
+    "n": 7
+   },
+   {
+    "cc": "HK",
+    "n": 7
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+    "n": 81
+   }
+  ],
+  "sample_addresses": [
+   "101.36.107.65",
+   "101.36.114.222",
+   "101.36.114.4",
+   "104.218.164.117",
+   "107.150.117.219"
+  ]
+ },
+ {
+  "id": "18ce39d260",
+  "addresses": 77,
+  "events": 80,
+  "agents": 18,
+  "first_seen": 1795960745.2238178,
+  "last_seen": 1796316637.0491896,
+  "tags": [
+   "cve-2025-31324"
+  ],
+  "cves": [
+   "CVE-2025-31324"
+  ],
+  "patterns": [
+   {
+    "id": 631,
+    "pattern": "GET /developmentserver/metadatauploader"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 77
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS8075 Microsoft Corporation",
+    "n": 77
+   }
+  ],
+  "sample_addresses": [
+   "135.119.91.133",
+   "135.119.91.67",
+   "135.237.120.224",
+   "172.169.234.0",
+   "172.174.132.82"
   ]
  },
  {
   "id": "b8b7f32135",
-  "addresses": 74,
+  "addresses": 75,
   "events": 164,
   "agents": 18,
-  "first_seen": 1795921901.278969,
-  "last_seen": 1796313967.9292815,
+  "first_seen": 1795954017.3661282,
+  "last_seen": 1796367412.3086152,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -200,89 +239,111 @@
    },
    {
     "cc": "AR",
-    "n": 15
+    "n": 13
    },
    {
     "cc": "BR",
-    "n": 12
+    "n": 11
    },
    {
     "cc": "VE",
-    "n": 7
+    "n": 9
    },
    {
-    "cc": "PH",
+    "cc": "TH",
     "n": 5
    }
   ],
   "networks": [
    {
     "network": "AS9829 Bharat Sanchar Nigam Ltd",
-    "n": 15
-   },
-   {
-    "network": "AS10617 SION S.A",
     "n": 13
    },
    {
+    "network": "AS10617 SION S.A",
+    "n": 12
+   },
+   {
     "network": "AS21826 Corporacion Telemic C.A.",
-    "n": 6
+    "n": 8
    }
   ],
   "sample_addresses": [
+   "1.10.205.62",
    "103.137.17.249",
    "103.159.154.247",
    "103.159.27.5",
-   "103.186.41.47",
-   "103.225.70.29"
+   "103.186.41.47"
   ]
  },
  {
-  "id": "18ce39d260",
-  "addresses": 65,
-  "events": 66,
-  "agents": 18,
-  "first_seen": 1795960745.2238178,
-  "last_seen": 1796245689.0469127,
+  "id": "056f900063",
+  "addresses": 63,
+  "events": 585,
+  "agents": 17,
+  "first_seen": 1795954986.2217698,
+  "last_seen": 1796374875.6854503,
   "tags": [
-   "cve-2025-31324"
+   "llm-endpoint"
   ],
-  "cves": [
-   "CVE-2025-31324"
-  ],
+  "cves": [],
   "patterns": [
    {
-    "id": 631,
-    "pattern": "GET /developmentserver/metadatauploader"
+    "id": 13653,
+    "pattern": "GET /api/tags"
    }
   ],
   "countries": [
    {
     "cc": "US",
-    "n": 65
+    "n": 18
+   },
+   {
+    "cc": "HK",
+    "n": 9
+   },
+   {
+    "cc": "CN",
+    "n": 9
+   },
+   {
+    "cc": "JP",
+    "n": 6
+   },
+   {
+    "cc": "DE",
+    "n": 3
    }
   ],
   "networks": [
    {
-    "network": "AS8075 Microsoft Corporation",
-    "n": 65
+    "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+    "n": 7
+   },
+   {
+    "network": "AS141167 AgotoZ HK Limited",
+    "n": 6
+   },
+   {
+    "network": "AS16509 Amazon.com, Inc.",
+    "n": 5
    }
   ],
   "sample_addresses": [
-   "135.119.91.133",
-   "135.119.91.67",
-   "135.237.120.224",
-   "172.212.203.66",
-   "20.102.91.13"
+   "100.23.174.66",
+   "101.36.119.242",
+   "103.106.191.171",
+   "103.38.15.29",
+   "104.194.155.15"
   ]
  },
  {
   "id": "8d12579c3c",
-  "addresses": 64,
-  "events": 65,
+  "addresses": 60,
+  "events": 61,
   "agents": 17,
-  "first_seen": 1795717489.2610018,
-  "last_seen": 1796305150.292142,
+  "first_seen": 1795802803.8280284,
+  "last_seen": 1796369674.0545726,
   "tags": [
    "command-injection",
    "cve-2024-12847"
@@ -299,11 +360,11 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 45
+    "n": 42
    },
    {
     "cc": "CN",
-    "n": 13
+    "n": 12
    },
    {
     "cc": "IN",
@@ -317,7 +378,7 @@
   "networks": [
    {
     "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 25
+    "n": 20
    },
    {
     "network": "AS4837 CHINA UNICOM China169 Backbone",
@@ -325,7 +386,7 @@
    },
    {
     "network": "AS138423 CMPak Limited",
-    "n": 5
+    "n": 4
    }
   ],
   "sample_addresses": [
@@ -333,77 +394,16 @@
    "103.162.159.91",
    "103.186.77.68",
    "103.203.45.4",
-   "103.26.86.181"
-  ]
- },
- {
-  "id": "056f900063",
-  "addresses": 63,
-  "events": 537,
-  "agents": 17,
-  "first_seen": 1795925174.732424,
-  "last_seen": 1796314742.9895546,
-  "tags": [
-   "llm-endpoint"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 13653,
-    "pattern": "GET /api/tags"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 20
-   },
-   {
-    "cc": "CN",
-    "n": 8
-   },
-   {
-    "cc": "HK",
-    "n": 7
-   },
-   {
-    "cc": "JP",
-    "n": 6
-   },
-   {
-    "cc": "DE",
-    "n": 3
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS141167 AgotoZ HK Limited",
-    "n": 6
-   },
-   {
-    "network": "AS16509 Amazon.com, Inc.",
-    "n": 5
-   },
-   {
-    "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "n": 5
-   }
-  ],
-  "sample_addresses": [
-   "100.23.174.66",
-   "101.36.119.242",
-   "103.106.191.171",
-   "104.194.155.15",
-   "104.223.50.72"
+   "103.31.100.165"
   ]
  },
  {
   "id": "e9afe62248",
-  "addresses": 52,
-  "events": 53,
+  "addresses": 53,
+  "events": 54,
   "agents": 17,
-  "first_seen": 1795743265.0468135,
-  "last_seen": 1796300278.5881312,
+  "first_seen": 1795780720.850226,
+  "last_seen": 1796372401.7900472,
   "tags": [
    "command-injection",
    "cve-2018-10561",
@@ -421,7 +421,7 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 36
+    "n": 37
    },
    {
     "cc": "CN",
@@ -429,83 +429,46 @@
    },
    {
     "cc": "IN",
-    "n": 3
+    "n": 2
+   },
+   {
+    "cc": "GE",
+    "n": 2
    },
    {
     "cc": "BR",
     "n": 2
-   },
-   {
-    "cc": "TW",
-    "n": 1
    }
   ],
   "networks": [
    {
     "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 26
+    "n": 27
    },
    {
     "network": "AS58470 Mobilink GSM, Pakistan Mobile Communication Ltd.",
-    "n": 3
+    "n": 4
    },
    {
-    "network": "AS59257 CMPak Limited",
-    "n": 2
+    "network": "AS4837 CHINA UNICOM China169 Backbone",
+    "n": 3
    }
   ],
   "sample_addresses": [
    "102.130.232.40",
    "103.159.42.203",
-   "103.176.16.113",
    "103.244.172.216",
-   "103.60.198.210"
-  ]
- },
- {
-  "id": "2e89352f2b",
-  "addresses": 48,
-  "events": 49,
-  "agents": 18,
-  "first_seen": 1795922680.9738777,
-  "last_seen": 1796159956.598096,
-  "tags": [
-   "java-spring"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 5821,
-    "pattern": "GET /actuator/health"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 48
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS8075 Microsoft Corporation",
-    "n": 48
-   }
-  ],
-  "sample_addresses": [
-   "130.131.162.132",
-   "172.169.250.32",
-   "172.174.234.181",
-   "172.212.203.49",
-   "20.106.227.69"
+   "103.60.198.210",
+   "103.66.148.217"
   ]
  },
  {
   "id": "170256ff9b",
-  "addresses": 43,
-  "events": 49,
+  "addresses": 52,
+  "events": 60,
   "agents": 16,
   "first_seen": 1796062986.766803,
-  "last_seen": 1796311134.4512634,
+  "last_seen": 1796373950.1312933,
   "tags": [
    "command-injection"
   ],
@@ -519,32 +482,32 @@
   "countries": [
    {
     "cc": "US",
-    "n": 8
+    "n": 9
    },
    {
     "cc": "CN",
-    "n": 6
+    "n": 8
    },
    {
     "cc": "JP",
+    "n": 4
+   },
+   {
+    "cc": "HK",
     "n": 3
    },
    {
     "cc": "AU",
     "n": 3
-   },
-   {
-    "cc": "AE",
-    "n": 3
    }
   ],
   "networks": [
    {
-    "network": "AS5384 EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISA",
-    "n": 3
+    "network": "AS4134 Chinanet",
+    "n": 4
    },
    {
-    "network": "AS4134 Chinanet",
+    "network": "AS5384 EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISA",
     "n": 3
    },
    {
@@ -554,72 +517,93 @@
   ],
   "sample_addresses": [
    "1.178.45.133",
+   "106.183.144.237",
    "108.71.84.223",
    "110.141.149.86",
-   "111.26.77.4",
-   "112.118.101.206"
+   "111.26.77.4"
   ]
  },
  {
-  "id": "675d4c474c",
-  "addresses": 32,
-  "events": 33,
+  "id": "2e89352f2b",
+  "addresses": 47,
+  "events": 48,
   "agents": 18,
-  "first_seen": 1795923318.5606682,
-  "last_seen": 1796225552.7618475,
+  "first_seen": 1796115417.1929395,
+  "last_seen": 1796348269.275401,
   "tags": [
-   "open-proxy-test"
+   "java-spring"
   ],
   "cves": [],
   "patterns": [
    {
-    "id": 30605,
-    "pattern": "CONNECT /"
+    "id": 5821,
+    "pattern": "GET /actuator/health"
    }
   ],
   "countries": [
    {
     "cc": "US",
-    "n": 18
-   },
-   {
-    "cc": "SG",
-    "n": 6
-   },
-   {
-    "cc": "GB",
-    "n": 2
-   },
-   {
-    "cc": "DE",
-    "n": 2
-   },
-   {
-    "cc": "CA",
-    "n": 2
+    "n": 47
    }
   ],
   "networks": [
    {
-    "network": "AS14061 DigitalOcean, LLC",
+    "network": "AS8075 Microsoft Corporation",
+    "n": 47
+   }
+  ],
+  "sample_addresses": [
+   "172.169.250.32",
+   "172.174.234.181",
+   "172.202.115.71",
+   "172.212.203.49",
+   "20.115.89.121"
+  ]
+ },
+ {
+  "id": "1e26edd3fc",
+  "addresses": 32,
+  "events": 33,
+  "agents": 17,
+  "first_seen": 1796282420.1785173,
+  "last_seen": 1796327234.5290425,
+  "tags": [
+   "admin-panel"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 5669,
+    "pattern": "GET /manager/html"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 32
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS8075 Microsoft Corporation",
     "n": 32
    }
   ],
   "sample_addresses": [
-   "104.131.38.32",
-   "134.209.227.15",
-   "137.184.24.227",
-   "142.93.124.119",
-   "142.93.82.46"
+   "130.131.162.213",
+   "172.169.249.243",
+   "172.202.114.251",
+   "172.212.203.125",
+   "20.118.37.206"
   ]
  },
  {
   "id": "5735229163",
   "addresses": 29,
-  "events": 960,
-  "agents": 17,
-  "first_seen": 1795919288.0336974,
-  "last_seen": 1796313639.197678,
+  "events": 792,
+  "agents": 18,
+  "first_seen": 1795953782.9293852,
+  "last_seen": 1796374864.8017578,
   "tags": [
    "open-proxy-test"
   ],
@@ -675,12 +659,73 @@
   ]
  },
  {
+  "id": "ca5f34488b",
+  "addresses": 25,
+  "events": 86,
+  "agents": 18,
+  "first_seen": 1795829979.9845479,
+  "last_seen": 1796338395.165743,
+  "tags": [
+   "llm-endpoint"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 14071,
+    "pattern": "GET /v1/models"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 16
+   },
+   {
+    "cc": "CN",
+    "n": 3
+   },
+   {
+    "cc": "SC",
+    "n": 1
+   },
+   {
+    "cc": "RO",
+    "n": 1
+   },
+   {
+    "cc": "PL",
+    "n": 1
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS8075 Microsoft Corporation",
+    "n": 9
+   },
+   {
+    "network": "AS396982 Google LLC",
+    "n": 4
+   },
+   {
+    "network": "AS4134 Chinanet",
+    "n": 2
+   }
+  ],
+  "sample_addresses": [
+   "109.199.104.87",
+   "115.60.60.53",
+   "119.97.46.159",
+   "130.131.119.178",
+   "146.70.144.44"
+  ]
+ },
+ {
   "id": "41acf75aaf",
   "addresses": 23,
-  "events": 30,
+  "events": 34,
   "agents": 1,
   "first_seen": 1795961501.6583357,
-  "last_seen": 1796308543.7188673,
+  "last_seen": 1796332050.047978,
   "tags": [
    "open-proxy-test"
   ],
@@ -740,8 +785,8 @@
   "addresses": 23,
   "events": 23,
   "agents": 15,
-  "first_seen": 1795755938.5904963,
-  "last_seen": 1796281634.0281365,
+  "first_seen": 1795807742.687419,
+  "last_seen": 1796339051.7287076,
   "tags": [
    "command-injection",
    "iot-router"
@@ -756,7 +801,11 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 17
+    "n": 16
+   },
+   {
+    "cc": "GE",
+    "n": 2
    },
    {
     "cc": "CN",
@@ -769,10 +818,6 @@
    {
     "cc": "RU",
     "n": 1
-   },
-   {
-    "cc": "GE",
-    "n": 1
    }
   ],
   "networks": [
@@ -781,11 +826,11 @@
     "n": 10
    },
    {
-    "network": "AS9416 Hoshin Multimedia Center Inc.",
-    "n": 1
+    "network": "AS34797 System Net Ltd",
+    "n": 2
    },
    {
-    "network": "AS4837 CHINA UNICOM China169 Backbone",
+    "network": "AS9416 Hoshin Multimedia Center Inc.",
     "n": 1
    }
   ],
@@ -798,73 +843,12 @@
   ]
  },
  {
-  "id": "ca5f34488b",
-  "addresses": 23,
-  "events": 82,
-  "agents": 18,
-  "first_seen": 1795829979.9845479,
-  "last_seen": 1796299799.6452365,
-  "tags": [
-   "llm-endpoint"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 14071,
-    "pattern": "GET /v1/models"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 15
-   },
-   {
-    "cc": "CN",
-    "n": 3
-   },
-   {
-    "cc": "SC",
-    "n": 1
-   },
-   {
-    "cc": "RO",
-    "n": 1
-   },
-   {
-    "cc": "NL",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS8075 Microsoft Corporation",
-    "n": 9
-   },
-   {
-    "network": "AS396982 Google LLC",
-    "n": 4
-   },
-   {
-    "network": "AS4134 Chinanet",
-    "n": 2
-   }
-  ],
-  "sample_addresses": [
-   "109.199.104.87",
-   "115.60.60.53",
-   "119.97.46.159",
-   "130.131.119.178",
-   "154.217.253.83"
-  ]
- },
- {
   "id": "2ef6aa6617",
-  "addresses": 22,
-  "events": 63,
-  "agents": 17,
+  "addresses": 23,
+  "events": 87,
+  "agents": 18,
   "first_seen": 1795976768.2480762,
-  "last_seen": 1796309376.996093,
+  "last_seen": 1796349987.052448,
   "tags": [
    "env-secrets"
   ],
@@ -920,12 +904,66 @@
   ]
  },
  {
-  "id": "d4a56a4eae",
+  "id": "0be9c0702e",
   "addresses": 20,
-  "events": 20,
+  "events": 108,
   "agents": 13,
-  "first_seen": 1795716977.2872214,
-  "last_seen": 1796274747.710237,
+  "first_seen": 1796010006.324272,
+  "last_seen": 1796364790.6764762,
+  "tags": [
+   "admin-panel",
+   "vpn-gateway"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 3035,
+    "pattern": "GET /admin/index.html"
+   },
+   {
+    "id": 17614,
+    "pattern": "GET /+cscoe+/logon.html"
+   },
+   {
+    "id": 17943,
+    "pattern": "GET /remote/login"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "FR",
+    "n": 13
+   },
+   {
+    "cc": "US",
+    "n": 7
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS12876 Scaleway SAS",
+    "n": 13
+   },
+   {
+    "network": "AS396982 Google LLC",
+    "n": 7
+   }
+  ],
+  "sample_addresses": [
+   "216.180.246.101",
+   "216.180.246.166",
+   "216.180.246.221",
+   "216.180.246.222",
+   "216.180.246.240"
+  ]
+ },
+ {
+  "id": "d4a56a4eae",
+  "addresses": 19,
+  "events": 19,
+  "agents": 11,
+  "first_seen": 1795788828.2062542,
+  "last_seen": 1796369751.240352,
   "tags": [
    "command-injection"
   ],
@@ -939,7 +977,7 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 14
+    "n": 13
    },
    {
     "cc": "CN",
@@ -971,81 +1009,18 @@
   "sample_addresses": [
    "103.186.77.64",
    "103.203.45.15",
-   "103.26.86.81",
    "103.99.196.0",
-   "103.99.196.3"
-  ]
- },
- {
-  "id": "7d8e266a42",
-  "addresses": 19,
-  "events": 246,
-  "agents": 14,
-  "first_seen": 1795935123.3428967,
-  "last_seen": 1796315632.9270623,
-  "tags": [
-   "cve-2025-55182"
-  ],
-  "cves": [
-   "CVE-2025-55182"
-  ],
-  "patterns": [
-   {
-    "id": 131888,
-    "pattern": "POST / [body: cve-2025-55182]"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 4
-   },
-   {
-    "cc": "FR",
-    "n": 4
-   },
-   {
-    "cc": "SG",
-    "n": 3
-   },
-   {
-    "cc": "GB",
-    "n": 2
-   },
-   {
-    "cc": "PL",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS51167 Contabo GmbH",
-    "n": 3
-   },
-   {
-    "network": "AS31898 Oracle Corporation",
-    "n": 2
-   },
-   {
-    "network": "AS207043 DEDIK SERVICES LIMITED",
-    "n": 2
-   }
-  ],
-  "sample_addresses": [
-   "109.123.250.11",
-   "129.151.76.152",
-   "134.19.179.211",
-   "141.11.243.166",
-   "141.148.10.38"
+   "103.99.196.3",
+   "105.198.0.18"
   ]
  },
  {
   "id": "cc38491c36",
-  "addresses": 17,
-  "events": 1404,
+  "addresses": 18,
+  "events": 1792,
   "agents": 7,
-  "first_seen": 1795769821.2724016,
-  "last_seen": 1796313102.9588172,
+  "first_seen": 1795873829.0035129,
+  "last_seen": 1796345280.1776013,
   "tags": [
    "env-secrets",
    "git-exposure"
@@ -1072,7 +1047,7 @@
    },
    {
     "cc": "SG",
-    "n": 4
+    "n": 5
    },
    {
     "cc": "VN",
@@ -1090,7 +1065,7 @@
   "networks": [
    {
     "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
-    "n": 10
+    "n": 11
    },
    {
     "network": "AS14061 DigitalOcean, LLC",
@@ -1111,11 +1086,11 @@
  },
  {
   "id": "4c949796ce",
-  "addresses": 16,
-  "events": 114,
+  "addresses": 18,
+  "events": 129,
   "agents": 16,
   "first_seen": 1795957808.7406783,
-  "last_seen": 1796315975.6040568,
+  "last_seen": 1796374521.3690834,
   "tags": [
    "env-secrets",
    "git-exposure"
@@ -1170,9 +1145,9 @@
   "sample_addresses": [
    "104.249.19.212",
    "109.123.234.206",
+   "118.172.227.18",
    "143.198.89.226",
-   "146.190.87.85",
-   "158.120.255.246"
+   "146.190.87.85"
   ]
  }
 ]
