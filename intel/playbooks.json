@@ -7,11 +7,11 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon",
-  "sessions": 20396,
+  "sessions": 19966,
   "agents": 18,
-  "sources": 133,
+  "sources": 134,
   "first_seen": 1794587120.3943331,
-  "last_seen": 1796576566.98326,
+  "last_seen": 1796598878.600379,
   "tags": []
  },
  {
@@ -26,11 +26,11 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > miner > cron-persistence > cleanup > upload",
-  "sessions": 4370,
+  "sessions": 4312,
   "agents": 18,
-  "sources": 133,
+  "sources": 134,
   "first_seen": 1794587120.9928033,
-  "last_seen": 1796576674.6276786,
+  "last_seen": 1796598796.6334562,
   "tags": []
  },
  {
@@ -41,11 +41,11 @@
    "cleanup"
   ],
   "pattern": "shell-recon > account-change > cleanup",
-  "sessions": 424,
+  "sessions": 452,
   "agents": 18,
   "sources": 40,
   "first_seen": 1796033027.6915612,
-  "last_seen": 1796576499.990008,
+  "last_seen": 1796598075.6607394,
   "tags": []
  },
  {
@@ -72,11 +72,11 @@
    "cleanup"
   ],
   "pattern": "shell-recon > cleanup",
-  "sessions": 92,
+  "sessions": 93,
   "agents": 18,
-  "sources": 68,
+  "sources": 69,
   "first_seen": 1794749835.0565763,
-  "last_seen": 1796557314.2813158,
+  "last_seen": 1796598655.9560869,
   "tags": []
  },
  {
@@ -91,7 +91,7 @@
   "agents": 18,
   "sources": 2,
   "first_seen": 1794668563.625231,
-  "last_seen": 1796563935.6898112,
+  "last_seen": 1796598725.2410486,
   "tags": []
  },
  {
@@ -101,11 +101,11 @@
    "account-change"
   ],
   "pattern": "shell-recon > account-change",
-  "sessions": 70,
+  "sessions": 74,
   "agents": 7,
-  "sources": 35,
+  "sources": 36,
   "first_seen": 1794740676.111122,
-  "last_seen": 1796547602.7151988,
+  "last_seen": 1796597780.5553675,
   "tags": []
  },
  {
@@ -117,8 +117,8 @@
    "upload"
   ],
   "pattern": "shell-recon > account-change > cleanup > upload",
-  "sessions": 60,
-  "agents": 18,
+  "sessions": 44,
+  "agents": 17,
   "sources": 38,
   "first_seen": 1795956401.849987,
   "last_seen": 1796032101.2216454,
@@ -139,6 +139,21 @@
   "tags": []
  },
  {
+  "id": 52392,
+  "stages": [
+   "shell-recon",
+   "account-change",
+   "shell-recon"
+  ],
+  "pattern": "shell-recon > account-change > shell-recon",
+  "sessions": 29,
+  "agents": 14,
+  "sources": 15,
+  "first_seen": 1794806225.91008,
+  "last_seen": 1796589622.2774951,
+  "tags": []
+ },
+ {
   "id": 8105,
   "stages": [
    "ssh-key-persistence",
@@ -150,11 +165,11 @@
    "upload"
   ],
   "pattern": "ssh-key-persistence > shell-recon > account-change > shell-recon > cron-persistence > shell-recon > upload",
-  "sessions": 24,
+  "sessions": 25,
   "agents": 5,
-  "sources": 340,
+  "sources": 341,
   "first_seen": 1794588916.0919945,
-  "last_seen": 1796525081.19273,
+  "last_seen": 1796582932.9273582,
   "tags": []
  },
  {
@@ -186,21 +201,6 @@
   "sources": 17,
   "first_seen": 1796213426.1164849,
   "last_seen": 1796230567.7629275,
-  "tags": []
- },
- {
-  "id": 52392,
-  "stages": [
-   "shell-recon",
-   "account-change",
-   "shell-recon"
-  ],
-  "pattern": "shell-recon > account-change > shell-recon",
-  "sessions": 16,
-  "agents": 1,
-  "sources": 15,
-  "first_seen": 1794806225.91008,
-  "last_seen": 1796321394.0121155,
   "tags": []
  },
  {
@@ -256,21 +256,6 @@
   "tags": []
  },
  {
-  "id": 233859,
-  "stages": [
-   "ssh-key-persistence",
-   "account-change",
-   "upload"
-  ],
-  "pattern": "ssh-key-persistence > account-change > upload",
-  "sessions": 6,
-  "agents": 4,
-  "sources": 6,
-  "first_seen": 1795982228.4077294,
-  "last_seen": 1796560532.9065614,
-  "tags": []
- },
- {
   "id": 40449,
   "stages": [
    "shell-recon",
@@ -285,19 +270,18 @@
   "tags": []
  },
  {
-  "id": 234630,
+  "id": 233859,
   "stages": [
    "ssh-key-persistence",
    "account-change",
-   "cleanup",
    "upload"
   ],
-  "pattern": "ssh-key-persistence > account-change > cleanup > upload",
-  "sessions": 4,
-  "agents": 2,
-  "sources": 3,
-  "first_seen": 1795988017.8574364,
-  "last_seen": 1796404053.445193,
+  "pattern": "ssh-key-persistence > account-change > upload",
+  "sessions": 5,
+  "agents": 4,
+  "sources": 6,
+  "first_seen": 1795982228.4077294,
+  "last_seen": 1796560532.9065614,
   "tags": []
  },
  {
@@ -335,6 +319,22 @@
   "sources": 1,
   "first_seen": 1796046342.191743,
   "last_seen": 1796507201.9156368,
+  "tags": []
+ },
+ {
+  "id": 234630,
+  "stages": [
+   "ssh-key-persistence",
+   "account-change",
+   "cleanup",
+   "upload"
+  ],
+  "pattern": "ssh-key-persistence > account-change > cleanup > upload",
+  "sessions": 3,
+  "agents": 1,
+  "sources": 3,
+  "first_seen": 1795988017.8574364,
+  "last_seen": 1796404053.445193,
   "tags": []
  },
  {
