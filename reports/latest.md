@@ -1,77 +1,77 @@
 # Threat situation report
-Period: last 7 days (2026-11-29 23:27 UTC to 2026-12-06 23:27 UTC) · 18 agents
+Period: last 7 days (2026-11-30 08:31 UTC to 2026-12-07 08:31 UTC) · 18 agents
 ## Key findings
-- **High confidence.** Activity against wordpress is about 2 times its usual level. _(6271 events on 18 of 18 agents)_
-- **High confidence.** Activity against http2-framing is about 5 times its usual level. _(382 events on 18 of 18 agents)_
+- **High confidence.** Activity against http2-framing is about 4 times its usual level. _(365 events on 18 of 18 agents)_
 - **Medium confidence.** Activity against sql-injection is about 3 times its usual level. _(118 events on 8 of 18 agents)_
-- **High confidence.** CVE-2017-9841 (PHPUnit eval-stdin remote code execution) is being attempted, a vulnerability CISA lists as exploited in the wild. _(496 attempts on 18 of 18 agents; first seen by the fleet 24 days ago)_
-- **High confidence.** CVE-2025-55182 (React Server Components remote code execution (React2Shell)) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(480 attempts on 18 of 18 agents; first seen by the fleet 15 days ago)_
-- **High confidence.** CVE-2025-30208 (Vite bypasses server\[.]fs\[.]deny with raw query) is being attempted. _(443 attempts on 16 of 18 agents; first seen by the fleet 23 days ago)_
-- **High confidence.** CVE-2020-11547 (PRTG Network Monitor information disclosure) is being attempted. _(240 attempts on 14 of 18 agents; first seen by the fleet 22 days ago)_
-- **Medium confidence.** 10 request patterns were seen for the first time; the most frequent is “Mozilla/{v} (compatible; ElevenlabsCrawler/{v}; +https\[:]//elevenlabs\[.]io/docs/bots)”. _(7772 events from 6 addresses on 1 of 18 agents)_
-- **Medium confidence.** The largest campaign uses 391 addresses with the same technique set (open-proxy-test). _(531 events on 1 of 18 agents)_
+- **Low confidence.** Activity against log4shell is new: nothing comparable in the earlier periods. _(39 events on 1 of 18 agents)_
+- **High confidence.** CVE-2025-55182 (React Server Components remote code execution (React2Shell)) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(506 attempts on 18 of 18 agents; first seen by the fleet 16 days ago)_
+- **High confidence.** CVE-2017-9841 (PHPUnit eval-stdin remote code execution) is being attempted, a vulnerability CISA lists as exploited in the wild. _(492 attempts on 18 of 18 agents; first seen by the fleet 24 days ago)_
+- **High confidence.** CVE-2025-30208 (Vite bypasses server\[.]fs\[.]deny with raw query) is being attempted. _(463 attempts on 16 of 18 agents; first seen by the fleet 23 days ago)_
+- **High confidence.** CVE-2024-4577 (PHP-CGI argument injection) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(171 attempts on 16 of 18 agents; first seen by the fleet 24 days ago)_
+- **Medium confidence.** 10 request patterns were seen for the first time; the most frequent is “/bin/sh -c 'mkdir -p /tmp/.sc-node && test -w /tmp/.sc-node'”. _(1409 events from 455 addresses on 1 of 18 agents)_
+- **Medium confidence.** The largest campaign uses 354 addresses with the same technique set (open-proxy-test). _(456 events on 1 of 18 agents)_
 
 ## Numbers
 | Events | Attacking addresses | High severity | Blocked now | Language-model agents | New patterns |
 |---|---|---|---|---|---|
-| 10000683 | 44061 | 35360 | 1055 | 0 | 10 |
+| 10000838 | 44519 | 35729 | 990 | 0 | 10 |
 
 ## Known exploits
 | CVE | Name | CVSS | CISA | Events | Agents |
 |---|---|---|---|---|---|
-| CVE-2017-9841 | PHPUnit eval-stdin remote code execution | `9.8 ` | exploited | 496 | 18 |
-| CVE-2025-55182 | React Server Components remote code execution (React2Shell) | `n/a ` | exploited, ransomware | 480 | 18 |
-| CVE-2025-30208 | `Vite bypasses server.fs.deny with raw query ` | `n/a ` | - | 443 | 16 |
-| CVE-2020-11547 | PRTG Network Monitor information disclosure | `n/a ` | - | 240 | 14 |
-| CVE-2024-4577 | PHP-CGI argument injection | `9.8 ` | exploited, ransomware | 173 | 16 |
-| CVE-2021-44228 | Log4Shell | `10.0 ` | exploited, ransomware | 128 | 11 |
+| CVE-2025-55182 | React Server Components remote code execution (React2Shell) | `n/a ` | exploited, ransomware | 506 | 18 |
+| CVE-2017-9841 | PHPUnit eval-stdin remote code execution | `9.8 ` | exploited | 492 | 18 |
+| CVE-2025-30208 | `Vite bypasses server.fs.deny with raw query ` | `n/a ` | - | 463 | 16 |
+| CVE-2024-4577 | PHP-CGI argument injection | `9.8 ` | exploited, ransomware | 171 | 16 |
+| CVE-2020-11547 | PRTG Network Monitor information disclosure | `n/a ` | - | 168 | 12 |
+| CVE-2021-44228 | Log4Shell | `10.0 ` | exploited, ransomware | 127 | 10 |
 | CVE-2025-31324 | SAP NetWeaver Visual Composer file upload | `10.0 ` | exploited, ransomware | 121 | 18 |
-| CVE-2024-12847 | `NETGEAR DGN setup.cgi OS command injection ` | `n/a ` | - | 66 | 17 |
-| CVE-2018-10561 | GPON router authentication bypass | `9.8 ` | exploited | 57 | 18 |
-| CVE-2022-31260 | ResourceSpace metadata export without authentication | `n/a ` | - | 57 | 13 |
+| CVE-2024-12847 | `NETGEAR DGN setup.cgi OS command injection ` | `n/a ` | - | 71 | 17 |
+| CVE-2026-4020 | Gravity SMTP sensitive information exposure via REST API | `n/a ` | - | 54 | 17 |
+| CVE-2018-10561 | GPON router authentication bypass | `9.8 ` | exploited | 53 | 16 |
 
 ## Technologies under attack
 | Technology | Events | Change | Agents |
 |---|---|---|---|
-| credential-attack | 225564 | `1.3x ` | 18 |
-| ssh | 181924 | `1.09x ` | 18 |
-| smb | 92646 | `1.67x ` | 18 |
-| mssql | 92609 | `1.77x ` | 18 |
-| smb1 | 75408 | `1.87x ` | 18 |
-| ssh-shell | 57144 | `0.98x ` | 18 |
-| telnet | 49026 | `1.04x ` | 18 |
-| rdp | 39175 | `0.9x ` | 18 |
-| redis | 36505 | `1.71x ` | 18 |
-| ssh-login | 36481 | `0.88x ` | 18 |
-| shell-recon | 20765 | `0.73x ` | 18 |
-| postgres | 16395 | `1.4x ` | 18 |
+| credential-attack | 218997 | `1.24x ` | 18 |
+| ssh | 186520 | `1.12x ` | 18 |
+| smb | 85887 | `1.48x ` | 18 |
+| mssql | 83375 | `1.49x ` | 18 |
+| smb1 | 68311 | `1.59x ` | 18 |
+| ssh-shell | 56811 | `0.98x ` | 18 |
+| telnet | 49471 | `1.05x ` | 18 |
+| rdp | 39675 | `0.91x ` | 18 |
+| ssh-login | 36246 | `0.88x ` | 18 |
+| redis | 34181 | `1.55x ` | 18 |
+| shell-recon | 20456 | `0.72x ` | 18 |
+| mysql | 16585 | `1.32x ` | 18 |
 
 ## New request patterns
 | Pattern | Events | Addresses | Confidence |
 |---|---|---|---|
-| `Mozilla/{v} (compatible; ElevenlabsCrawler/{v}; +https://elevenlabs.io/docs/bots) ` | 7772 | 6 | medium |
 | `/bin/sh -c 'mkdir -p /tmp/.sc-node && test -w /tmp/.sc-node' ` | 1409 | 455 | medium |
 | `/bin/sh -c 'id -u' ` | 1123 | 479 | medium |
 | `/bin/sh -c 'mkdir -p /var/tmp/.sc-node && test -w /var/tmp/.sc-node' ` | 916 | 455 | medium |
 | `/bin/sh -c 'mkdir -p /dev/shm/.sc-node && test -w /dev/shm/.sc-node' ` | 913 | 453 | medium |
-| `telnet echo QZ9$((3+4)) ` | 765 | 5 | medium |
+| `telnet echo QZ9$((3+4)) ` | 777 | 5 | medium |
 | `/bin/sh -c 'printf %s "$HOME"' ` | 760 | 393 | medium |
 | `rdp 144.202.123.143 ` | 711 | 21 | medium |
+| `/bin/sh -c 'mkdir -p /tmp/.cache/.sc-node && test -w /tmp/.cache/.sc-node' ` | 485 | 305 | medium |
 
 ## Campaigns
 | Techniques | Addresses | Events | Agents |
 |---|---|---|---|
-| open-proxy-test | 391 | 531 | 1 |
-| admin-panel, iot-router | 99 | 99 | 18 |
-| llm-endpoint | 94 | 599 | 18 |
-| CVE-2025-31324 | 90 | 94 | 18 |
-| env-secrets | 84 | 151 | 18 |
+| open-proxy-test | 354 | 456 | 1 |
+| llm-endpoint | 102 | 608 | 18 |
+| admin-panel, iot-router | 96 | 96 | 17 |
+| CVE-2025-31324 | 93 | 98 | 18 |
+| env-secrets | 87 | 161 | 18 |
 
 ## Indicators (de-fanged, never fetch)
 | Indicator | Attacking addresses |
 |---|---|
 | `hxxp://maxcdn[.]bootstrapcdn[.]com/font-awesome/4[.]3[.]0/css/font-awesome[.]min[.]css?ver=4[.]9[.]8 ` | 778 |
-| a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2 | 534 |
+| a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2 | 536 |
 | 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b | 211 |
 | e150a1ec81e8e93e1eae2c3a77e66ec6dbd6a3b460f89c1d08aecf422ee401a0 | 134 |
 | 2634c3097f98e36865f0c572009c4ffd73316bc8b88ccfe8d196af35f46e2394 | 134 |
@@ -89,43 +89,43 @@ Period: last 7 days (2026-11-29 23:27 UTC to 2026-12-06 23:27 UTC) · 18 agents
 ## ATT&CK techniques
 | Tactic | Technique | Name | Events | Agents | Confidence |
 |---|---|---|---|---|---|
-| Reconnaissance | `T1595.001 ` | Scanning IP Blocks | 370341 | 18 | high |
-| Reconnaissance | `T1595.003 ` | Wordlist Scanning | 27854 | 18 | high |
-| Reconnaissance | `T1595.002 ` | Vulnerability Scanning | 18445 | 18 | high |
-| Reconnaissance | T1594 | Search Victim-Owned Websites | 6755 | 18 | high |
-| Initial Access | T1133 | External Remote Services | 128780 | 18 | high |
-| Initial Access | T1078 | Valid Accounts | 36506 | 18 | high |
-| Initial Access | T1190 | Exploit Public-Facing Application | 3062 | 18 | high |
-| Execution | `T1059.004 ` | Unix Shell | 57783 | 18 | high |
-| Persistence | `T1053.003 ` | Cron | 4524 | 18 | high |
-| Persistence | T1098 | Account Manipulation | 701 | 18 | high |
-| Persistence | `T1098.004 ` | SSH Authorized Keys | 273 | 11 | high |
+| Reconnaissance | `T1595.001 ` | Scanning IP Blocks | 361011 | 18 | high |
+| Reconnaissance | `T1595.003 ` | Wordlist Scanning | 27312 | 18 | high |
+| Reconnaissance | `T1595.002 ` | Vulnerability Scanning | 17941 | 18 | high |
+| Reconnaissance | T1594 | Search Victim-Owned Websites | 6790 | 18 | high |
+| Initial Access | T1133 | External Remote Services | 131235 | 18 | high |
+| Initial Access | T1078 | Valid Accounts | 36273 | 18 | high |
+| Initial Access | T1190 | Exploit Public-Facing Application | 2973 | 18 | high |
+| Execution | `T1059.004 ` | Unix Shell | 57501 | 18 | high |
+| Persistence | `T1053.003 ` | Cron | 4374 | 18 | high |
+| Persistence | T1098 | Account Manipulation | 698 | 18 | high |
+| Persistence | `T1098.004 ` | SSH Authorized Keys | 311 | 11 | high |
 | Persistence | `T1543.002 ` | Systemd Service | 18 | 1 | low |
-| Stealth | `T1070.004 ` | File Deletion | 6126 | 18 | high |
-| Stealth | `T1070.003 ` | Clear Command History | 696 | 18 | high |
-| Defense Impairment | `T1222.002 ` | Linux and Mac Permissions | 476 | 18 | high |
-| Credential Access | `T1110.001 ` | Password Guessing | 225564 | 18 | high |
-| Credential Access | `T1552.001 ` | Credentials In Files | 14139 | 18 | high |
-| Discovery | T1082 | System Information Discovery | 22081 | 18 | high |
-| Discovery | T1057 | Process Discovery | 4764 | 18 | high |
-| Discovery | T1083 | File and Directory Discovery | 1876 | 18 | high |
-| Discovery | T1033 | `System Owner/User Discovery ` | 1456 | 17 | high |
-| Discovery | T1016 | System Network Configuration Discovery | 203 | 18 | high |
-| Command and Control | T1090 | Proxy | 14305 | 18 | high |
-| Command and Control | T1105 | Ingress Tool Transfer | 11729 | 18 | high |
-| Impact | `T1496.001 ` | Compute Hijacking | 4469 | 18 | high |
+| Stealth | `T1070.004 ` | File Deletion | 5957 | 18 | high |
+| Stealth | `T1070.003 ` | Clear Command History | 722 | 18 | high |
+| Defense Impairment | `T1222.002 ` | Linux and Mac Permissions | 517 | 18 | high |
+| Credential Access | `T1110.001 ` | Password Guessing | 218997 | 18 | high |
+| Credential Access | `T1552.001 ` | Credentials In Files | 13629 | 18 | high |
+| Discovery | T1082 | System Information Discovery | 21803 | 18 | high |
+| Discovery | T1057 | Process Discovery | 4568 | 18 | high |
+| Discovery | T1083 | File and Directory Discovery | 1874 | 18 | high |
+| Discovery | T1033 | `System Owner/User Discovery ` | 1492 | 17 | high |
+| Discovery | T1016 | System Network Configuration Discovery | 205 | 18 | high |
+| Command and Control | T1090 | Proxy | 14411 | 18 | high |
+| Command and Control | T1105 | Ingress Tool Transfer | 11320 | 18 | high |
+| Impact | `T1496.001 ` | Compute Hijacking | 4315 | 18 | high |
 
 ## Recommendations
-- Patch or take offline anything affected by CVE-2017-9841 (PHPUnit eval-stdin remote code execution). _496 attempts on 18 agents in this period, listed by CISA as exploited in the wild._
-- Patch or take offline anything affected by CVE-2025-55182 (React Server Components remote code execution (React2Shell)). _480 attempts on 18 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2025-30208 (Vite bypasses server\[.]fs\[.]deny with raw query). _443 attempts on 16 agents in this period._
-- Patch or take offline anything affected by CVE-2020-11547 (PRTG Network Monitor information disclosure). _240 attempts on 14 agents in this period._
-- Patch or take offline anything affected by CVE-2024-4577 (PHP-CGI argument injection). _173 attempts on 16 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2021-44228 (Log4Shell). _128 attempts on 11 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2025-55182 (React Server Components remote code execution (React2Shell)). _506 attempts on 18 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2017-9841 (PHPUnit eval-stdin remote code execution). _492 attempts on 18 agents in this period, listed by CISA as exploited in the wild._
+- Patch or take offline anything affected by CVE-2025-30208 (Vite bypasses server\[.]fs\[.]deny with raw query). _463 attempts on 16 agents in this period._
+- Patch or take offline anything affected by CVE-2024-4577 (PHP-CGI argument injection). _171 attempts on 16 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2020-11547 (PRTG Network Monitor information disclosure). _168 attempts on 12 agents in this period._
+- Patch or take offline anything affected by CVE-2021-44228 (Log4Shell). _127 attempts on 10 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
 - Patch or take offline anything affected by CVE-2025-31324 (SAP NetWeaver Visual Composer file upload). _121 attempts on 18 agents in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2024-12847 (NETGEAR DGN setup\[.]cgi OS command injection). _66 attempts on 17 agents in this period._
-- Patch or take offline anything affected by CVE-2018-10561 (GPON router authentication bypass). _57 attempts on 18 agents in this period, listed by CISA as exploited in the wild._
-- Patch or take offline anything affected by CVE-2022-31260 (ResourceSpace metadata export without authentication). _57 attempts on 13 agents in this period._
+- Patch or take offline anything affected by CVE-2024-12847 (NETGEAR DGN setup\[.]cgi OS command injection). _71 attempts on 17 agents in this period._
+- Patch or take offline anything affected by CVE-2026-4020 (Gravity SMTP sensitive information exposure via REST API). _54 attempts on 17 agents in this period._
+- Patch or take offline anything affected by CVE-2018-10561 (GPON router authentication bypass). _53 attempts on 16 agents in this period, listed by CISA as exploited in the wild._
 
 ## Method and limits
 - Source: decoy services (honeypots) on internet-facing servers. They have no legitimate users, so everything recorded is unsolicited.
