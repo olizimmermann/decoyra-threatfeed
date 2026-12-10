@@ -1,11 +1,11 @@
 [
  {
   "id": "b8b7f32135",
-  "addresses": 188,
-  "events": 1092,
+  "addresses": 470,
+  "events": 2689,
   "agents": 18,
-  "first_seen": 1796274040.431562,
-  "last_seen": 1796850996.5234742,
+  "first_seen": 1796296627.7724638,
+  "last_seen": 1796894465.1512558,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -20,53 +20,114 @@
   "countries": [
    {
     "cc": "AR",
-    "n": 79
+    "n": 215
    },
    {
     "cc": "IN",
-    "n": 31
+    "n": 45
    },
    {
     "cc": "BR",
-    "n": 16
+    "n": 24
    },
    {
-    "cc": "TR",
-    "n": 9
+    "cc": "VE",
+    "n": 22
    },
    {
-    "cc": "TH",
-    "n": 9
+    "cc": "MZ",
+    "n": 18
    }
   ],
   "networks": [
    {
     "network": "AS10617 SION S.A",
-    "n": 75
+    "n": 197
    },
    {
     "network": "AS9829 Bharat Sanchar Nigam Ltd",
-    "n": 23
+    "n": 26
    },
    {
-    "network": "AS16135 TURKCELL ILETISIM HIZMETLERI A.S.",
-    "n": 9
+    "network": "AS21826 Corporacion Telemic C.A.",
+    "n": 21
    }
   ],
   "sample_addresses": [
    "1.10.205.62",
    "103.120.250.118",
+   "103.121.152.59",
    "103.154.202.216",
-   "103.22.140.24",
-   "103.244.219.31"
+   "103.160.134.162"
+  ]
+ },
+ {
+  "id": "170256ff9b",
+  "addresses": 164,
+  "events": 226,
+  "agents": 17,
+  "first_seen": 1796291208.786333,
+  "last_seen": 1796893047.069317,
+  "tags": [
+   "command-injection"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 244964,
+    "pattern": "POST /cgi-bin/webapi [body: command-injection]"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 39
+   },
+   {
+    "cc": "CN",
+    "n": 30
+   },
+   {
+    "cc": "GB",
+    "n": 10
+   },
+   {
+    "cc": "SG",
+    "n": 8
+   },
+   {
+    "cc": "AU",
+    "n": 7
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS4134 Chinanet",
+    "n": 9
+   },
+   {
+    "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
+    "n": 9
+   },
+   {
+    "network": "AS4766 Korea Telecom",
+    "n": 6
+   }
+  ],
+  "sample_addresses": [
+   "1.178.45.133",
+   "101.35.50.194",
+   "101.37.65.193",
+   "103.153.174.82",
+   "103.206.81.86"
   ]
  },
  {
   "id": "a068404a02",
-  "addresses": 176,
-  "events": 190,
+  "addresses": 146,
+  "events": 160,
   "agents": 1,
-  "first_seen": 1796265598.41751,
+  "first_seen": 1796291259.841312,
   "last_seen": 1796338360.2634866,
   "tags": [
    "open-proxy-test"
@@ -81,33 +142,33 @@
   "countries": [
    {
     "cc": "RU",
-    "n": 51
+    "n": 41
    },
    {
     "cc": "IN",
-    "n": 16
+    "n": 12
    },
    {
     "cc": "EG",
-    "n": 13
-   },
-   {
-    "cc": "PK",
     "n": 10
    },
    {
     "cc": "US",
-    "n": 9
+    "n": 8
+   },
+   {
+    "cc": "PK",
+    "n": 8
    }
   ],
   "networks": [
    {
     "network": "AS12389 PJSC Rostelecom",
-    "n": 10
+    "n": 9
    },
    {
     "network": "AS8452 TE-AS",
-    "n": 7
+    "n": 6
    },
    {
     "network": "AS55836 Reliance Jio Infocomm Limited",
@@ -115,81 +176,121 @@
    }
   ],
   "sample_addresses": [
-   "1.239.152.130",
    "101.53.237.190",
    "102.0.36.104",
    "102.100.195.71",
-   "102.176.180.46"
+   "102.176.180.46",
+   "102.210.16.125"
   ]
  },
  {
-  "id": "170256ff9b",
-  "addresses": 156,
-  "events": 213,
-  "agents": 18,
-  "first_seen": 1796247466.5241106,
-  "last_seen": 1796850602.6461163,
+  "id": "b7653d1284",
+  "addresses": 116,
+  "events": 117,
+  "agents": 17,
+  "first_seen": 1796292626.0245707,
+  "last_seen": 1796895257.4795232,
   "tags": [
-   "command-injection"
+   "admin-panel",
+   "iot-router"
   ],
   "cves": [],
   "patterns": [
    {
-    "id": 244964,
-    "pattern": "POST /cgi-bin/webapi [body: command-injection]"
+    "id": 3829,
+    "pattern": "GET /boaform/admin/formlogin?psd=&username="
+   }
+  ],
+  "countries": [
+   {
+    "cc": "PK",
+    "n": 83
+   },
+   {
+    "cc": "CN",
+    "n": 18
+   },
+   {
+    "cc": "IN",
+    "n": 7
+   },
+   {
+    "cc": "GE",
+    "n": 2
+   },
+   {
+    "cc": "TR",
+    "n": 1
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS9541 Cyber Internet Services (Private) Limited",
+    "n": 50
+   },
+   {
+    "network": "AS4837 CHINA UNICOM China169 Backbone",
+    "n": 16
+   },
+   {
+    "network": "AS138423 CMPak Limited",
+    "n": 10
+   }
+  ],
+  "sample_addresses": [
+   "101.53.225.84",
+   "101.53.235.186",
+   "101.71.52.10",
+   "102.212.40.233",
+   "103.174.243.214"
+  ]
+ },
+ {
+  "id": "18ce39d260",
+  "addresses": 112,
+  "events": 113,
+  "agents": 18,
+  "first_seen": 1796316344.454199,
+  "last_seen": 1796852632.468431,
+  "tags": [
+   "cve-2025-31324"
+  ],
+  "cves": [
+   "CVE-2025-31324"
+  ],
+  "patterns": [
+   {
+    "id": 631,
+    "pattern": "GET /developmentserver/metadatauploader"
    }
   ],
   "countries": [
    {
     "cc": "US",
-    "n": 41
-   },
-   {
-    "cc": "CN",
-    "n": 26
-   },
-   {
-    "cc": "GB",
-    "n": 11
-   },
-   {
-    "cc": "SG",
-    "n": 7
-   },
-   {
-    "cc": "KR",
-    "n": 6
+    "n": 112
    }
   ],
   "networks": [
    {
-    "network": "AS4134 Chinanet",
-    "n": 9
-   },
-   {
-    "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
-    "n": 8
-   },
-   {
-    "network": "AS4766 Korea Telecom",
-    "n": 6
+    "network": "AS8075 Microsoft Corporation",
+    "n": 112
    }
   ],
   "sample_addresses": [
-   "1.178.45.133",
-   "101.37.65.193",
-   "103.153.174.82",
-   "103.28.160.146",
-   "104.168.112.189"
+   "13.86.107.138",
+   "13.86.117.18",
+   "135.119.114.156",
+   "135.119.91.133",
+   "135.237.120.224"
   ]
  },
  {
   "id": "056f900063",
-  "addresses": 114,
-  "events": 684,
+  "addresses": 109,
+  "events": 685,
   "agents": 18,
-  "first_seen": 1796264860.1328733,
-  "last_seen": 1796850902.7626035,
+  "first_seen": 1796291387.695387,
+  "last_seen": 1796895257.979642,
   "tags": [
    "llm-endpoint"
   ],
@@ -206,20 +307,20 @@
     "n": 51
    },
    {
-    "cc": "HK",
-    "n": 10
+    "cc": "CN",
+    "n": 11
    },
    {
-    "cc": "CN",
-    "n": 10
+    "cc": "HK",
+    "n": 7
    },
    {
     "cc": "JP",
-    "n": 8
+    "n": 6
    },
    {
     "cc": "NL",
-    "n": 5
+    "n": 4
    }
   ],
   "networks": [
@@ -229,7 +330,7 @@
    },
    {
     "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "n": 10
+    "n": 7
    },
    {
     "network": "AS16509 Amazon.com, Inc.",
@@ -239,80 +340,18 @@
   "sample_addresses": [
    "100.23.106.117",
    "101.36.119.242",
+   "101.70.145.166",
    "103.218.237.88",
-   "103.38.15.29",
-   "104.194.155.15"
-  ]
- },
- {
-  "id": "b7653d1284",
-  "addresses": 111,
-  "events": 112,
-  "agents": 17,
-  "first_seen": 1796265814.1298673,
-  "last_seen": 1796827050.7617555,
-  "tags": [
-   "admin-panel",
-   "iot-router"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 3829,
-    "pattern": "GET /boaform/admin/formlogin?psd=&username="
-   }
-  ],
-  "countries": [
-   {
-    "cc": "PK",
-    "n": 80
-   },
-   {
-    "cc": "CN",
-    "n": 16
-   },
-   {
-    "cc": "IN",
-    "n": 7
-   },
-   {
-    "cc": "GE",
-    "n": 3
-   },
-   {
-    "cc": "TR",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 48
-   },
-   {
-    "network": "AS4837 CHINA UNICOM China169 Backbone",
-    "n": 15
-   },
-   {
-    "network": "AS138423 CMPak Limited",
-    "n": 10
-   }
-  ],
-  "sample_addresses": [
-   "101.53.225.84",
-   "101.53.235.186",
-   "103.174.243.214",
-   "103.176.16.14",
-   "103.179.240.176"
+   "103.38.15.29"
   ]
  },
  {
   "id": "d672baa340",
-  "addresses": 100,
-  "events": 234,
+  "addresses": 102,
+  "events": 240,
   "agents": 4,
   "first_seen": 1796418637.9030836,
-  "last_seen": 1796849364.6128929,
+  "last_seen": 1796863885.5848753,
   "tags": [
    "php",
    "wordpress"
@@ -343,11 +382,11 @@
    },
    {
     "cc": "VN",
-    "n": 5
+    "n": 6
    },
    {
-    "cc": "SG",
-    "n": 4
+    "cc": "NL",
+    "n": 5
    }
   ],
   "networks": [
@@ -373,51 +412,12 @@
   ]
  },
  {
-  "id": "18ce39d260",
-  "addresses": 96,
-  "events": 96,
-  "agents": 18,
-  "first_seen": 1796316344.454199,
-  "last_seen": 1796748569.5230327,
-  "tags": [
-   "cve-2025-31324"
-  ],
-  "cves": [
-   "CVE-2025-31324"
-  ],
-  "patterns": [
-   {
-    "id": 631,
-    "pattern": "GET /developmentserver/metadatauploader"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 96
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS8075 Microsoft Corporation",
-    "n": 96
-   }
-  ],
-  "sample_addresses": [
-   "13.86.107.138",
-   "13.86.117.18",
-   "135.119.114.156",
-   "135.119.91.133",
-   "135.237.120.224"
-  ]
- },
- {
   "id": "0637e74295",
-  "addresses": 90,
-  "events": 186,
+  "addresses": 91,
+  "events": 190,
   "agents": 18,
-  "first_seen": 1796268474.4274123,
-  "last_seen": 1796840144.7815347,
+  "first_seen": 1796295956.5505927,
+  "last_seen": 1796893175.5743506,
   "tags": [
    "env-secrets"
   ],
@@ -430,16 +430,16 @@
   ],
   "countries": [
    {
+    "cc": "US",
+    "n": 13
+   },
+   {
     "cc": "KR",
     "n": 12
    },
    {
     "cc": "HK",
     "n": 12
-   },
-   {
-    "cc": "US",
-    "n": 11
    },
    {
     "cc": "GB",
@@ -453,7 +453,7 @@
   "networks": [
    {
     "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "n": 86
+    "n": 87
    },
    {
     "network": "AS141679 China Telecom",
@@ -512,10 +512,10 @@
  {
   "id": "5735229163",
   "addresses": 80,
-  "events": 2367,
+  "events": 2459,
   "agents": 18,
-  "first_seen": 1796264789.9144285,
-  "last_seen": 1796849495.1201415,
+  "first_seen": 1796294244.0929003,
+  "last_seen": 1796895915.53673,
   "tags": [
    "open-proxy-test"
   ],
@@ -572,11 +572,11 @@
  },
  {
   "id": "8d12579c3c",
-  "addresses": 61,
-  "events": 61,
-  "agents": 17,
-  "first_seen": 1796246403.214373,
-  "last_seen": 1796848817.403529,
+  "addresses": 59,
+  "events": 59,
+  "agents": 16,
+  "first_seen": 1796294329.3557804,
+  "last_seen": 1796875058.7944539,
   "tags": [
    "command-injection",
    "cve-2024-12847"
@@ -593,7 +593,7 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 38
+    "n": 36
    },
    {
     "cc": "CN",
@@ -619,7 +619,7 @@
    },
    {
     "network": "AS4837 CHINA UNICOM China169 Backbone",
-    "n": 8
+    "n": 7
    },
    {
     "network": "AS59257 CMPak Limited",
@@ -631,16 +631,16 @@
    "103.186.77.69",
    "103.186.77.75",
    "103.186.77.79",
-   "103.203.45.4"
+   "103.203.45.6"
   ]
  },
  {
   "id": "1e26edd3fc",
   "addresses": 48,
-  "events": 50,
+  "events": 49,
   "agents": 18,
-  "first_seen": 1796282420.1785173,
-  "last_seen": 1796832993.10982,
+  "first_seen": 1796327037.948788,
+  "last_seen": 1796875722.6338167,
   "tags": [
    "admin-panel"
   ],
@@ -664,7 +664,7 @@
    }
   ],
   "sample_addresses": [
-   "130.131.162.213",
+   "135.119.114.141",
    "172.169.249.243",
    "172.202.114.251",
    "172.203.217.116",
@@ -672,77 +672,12 @@
   ]
  },
  {
-  "id": "e9afe62248",
-  "addresses": 46,
-  "events": 46,
-  "agents": 14,
-  "first_seen": 1796247294.6115842,
-  "last_seen": 1796799316.5716069,
-  "tags": [
-   "command-injection",
-   "cve-2018-10561",
-   "iot-router"
-  ],
-  "cves": [
-   "CVE-2018-10561"
-  ],
-  "patterns": [
-   {
-    "id": 23897,
-    "pattern": "POST /gponform/diag_form?images/= [body: command-injection]"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "PK",
-    "n": 33
-   },
-   {
-    "cc": "CN",
-    "n": 7
-   },
-   {
-    "cc": "TW",
-    "n": 2
-   },
-   {
-    "cc": "RU",
-    "n": 1
-   },
-   {
-    "cc": "IN",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 22
-   },
-   {
-    "network": "AS4837 CHINA UNICOM China169 Backbone",
-    "n": 5
-   },
-   {
-    "network": "AS138423 CMPak Limited",
-    "n": 3
-   }
-  ],
-  "sample_addresses": [
-   "101.53.225.229",
-   "101.53.233.88",
-   "103.244.172.216",
-   "103.26.83.41",
-   "103.99.197.253"
-  ]
- },
- {
   "id": "8814102408",
-  "addresses": 46,
-  "events": 67,
-  "agents": 18,
-  "first_seen": 1796273494.317651,
-  "last_seen": 1796836943.7698855,
+  "addresses": 43,
+  "events": 63,
+  "agents": 17,
+  "first_seen": 1796308259.715175,
+  "last_seen": 1796876962.0364573,
   "tags": [
    "iot-router"
   ],
@@ -756,7 +691,7 @@
   "countries": [
    {
     "cc": "DE",
-    "n": 26
+    "n": 23
    },
    {
     "cc": "CN",
@@ -778,7 +713,7 @@
   "networks": [
    {
     "network": "AS14061 DigitalOcean, LLC",
-    "n": 26
+    "n": 23
    },
    {
     "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
@@ -798,12 +733,77 @@
   ]
  },
  {
+  "id": "e9afe62248",
+  "addresses": 41,
+  "events": 41,
+  "agents": 14,
+  "first_seen": 1796300278.5881312,
+  "last_seen": 1796881157.880426,
+  "tags": [
+   "command-injection",
+   "cve-2018-10561",
+   "iot-router"
+  ],
+  "cves": [
+   "CVE-2018-10561"
+  ],
+  "patterns": [
+   {
+    "id": 23897,
+    "pattern": "POST /gponform/diag_form?images/= [body: command-injection]"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "PK",
+    "n": 27
+   },
+   {
+    "cc": "CN",
+    "n": 6
+   },
+   {
+    "cc": "TW",
+    "n": 2
+   },
+   {
+    "cc": "RU",
+    "n": 2
+   },
+   {
+    "cc": "CA",
+    "n": 2
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS9541 Cyber Internet Services (Private) Limited",
+    "n": 19
+   },
+   {
+    "network": "AS4837 CHINA UNICOM China169 Backbone",
+    "n": 5
+   },
+   {
+    "network": "AS138423 CMPak Limited",
+    "n": 3
+   }
+  ],
+  "sample_addresses": [
+   "101.53.225.229",
+   "101.53.233.88",
+   "103.26.83.41",
+   "103.99.197.253",
+   "119.14.82.55"
+  ]
+ },
+ {
   "id": "a555128e77",
-  "addresses": 33,
-  "events": 226,
+  "addresses": 35,
+  "events": 244,
   "agents": 18,
-  "first_seen": 1796270714.940084,
-  "last_seen": 1796845417.3365664,
+  "first_seen": 1796301688.080345,
+  "last_seen": 1796888843.385635,
   "tags": [
    "git-exposure"
   ],
@@ -820,26 +820,26 @@
     "n": 16
    },
    {
+    "cc": "SG",
+    "n": 3
+   },
+   {
     "cc": "MU",
     "n": 3
    },
    {
-    "cc": "SG",
-    "n": 2
+    "cc": "DE",
+    "n": 3
    },
    {
     "cc": "JP",
-    "n": 2
-   },
-   {
-    "cc": "ID",
     "n": 2
    }
   ],
   "networks": [
    {
     "network": "AS14061 DigitalOcean, LLC",
-    "n": 8
+    "n": 9
    },
    {
     "network": "AS396982 Google LLC",
@@ -913,11 +913,11 @@
  },
  {
   "id": "cc38491c36",
-  "addresses": 30,
-  "events": 5169,
-  "agents": 14,
-  "first_seen": 1796271198.7184522,
-  "last_seen": 1796850824.6517284,
+  "addresses": 32,
+  "events": 5503,
+  "agents": 15,
+  "first_seen": 1796299893.0923483,
+  "last_seen": 1796895717.271058,
   "tags": [
    "env-secrets",
    "git-exposure"
@@ -940,7 +940,7 @@
   "countries": [
    {
     "cc": "BE",
-    "n": 10
+    "n": 12
    },
    {
     "cc": "CN",
@@ -962,7 +962,7 @@
   "networks": [
    {
     "network": "AS396982 Google LLC",
-    "n": 10
+    "n": 12
    },
    {
     "network": "AS37963 Hangzhou Alibaba Advertising Co.,Ltd.",
@@ -983,11 +983,11 @@
  },
  {
   "id": "cfa2c3f653",
-  "addresses": 29,
-  "events": 124,
+  "addresses": 30,
+  "events": 130,
   "agents": 18,
-  "first_seen": 1796269201.064444,
-  "last_seen": 1796835303.4976845,
+  "first_seen": 1796292024.696872,
+  "last_seen": 1796881346.267445,
   "tags": [
    "env-secrets",
    "llm-endpoint"
@@ -1006,7 +1006,7 @@
   "countries": [
    {
     "cc": "US",
-    "n": 6
+    "n": 7
    },
    {
     "cc": "HK",
@@ -1017,18 +1017,18 @@
     "n": 3
    },
    {
-    "cc": "NG",
+    "cc": "KR",
     "n": 3
    },
    {
-    "cc": "KR",
+    "cc": "GB",
     "n": 3
    }
   ],
   "networks": [
    {
     "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "n": 29
+    "n": 30
    }
   ],
   "sample_addresses": [
@@ -1040,12 +1040,49 @@
   ]
  },
  {
+  "id": "bbe5768b51",
+  "addresses": 28,
+  "events": 28,
+  "agents": 13,
+  "first_seen": 1796330935.869802,
+  "last_seen": 1796894812.3411517,
+  "tags": [
+   "admin-panel"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 3035,
+    "pattern": "GET /admin/index.html"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 28
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS396982 Google LLC",
+    "n": 28
+   }
+  ],
+  "sample_addresses": [
+   "216.180.246.105",
+   "216.180.246.118",
+   "216.180.246.123",
+   "216.180.246.125",
+   "216.180.246.137"
+  ]
+ },
+ {
   "id": "0d13708bf2",
-  "addresses": 24,
-  "events": 188,
-  "agents": 17,
-  "first_seen": 1796265725.7119503,
-  "last_seen": 1796849136.136586,
+  "addresses": 26,
+  "events": 179,
+  "agents": 16,
+  "first_seen": 1796297844.9473789,
+  "last_seen": 1796889450.832943,
   "tags": [
    "llm-endpoint"
   ],
@@ -1102,68 +1139,6 @@
    "12.12.112.233",
    "13.140.75.72",
    "143.198.91.197"
-  ]
- },
- {
-  "id": "3db0c12268",
-  "addresses": 22,
-  "events": 39,
-  "agents": 15,
-  "first_seen": 1796423707.9036033,
-  "last_seen": 1796829593.2394357,
-  "tags": [
-   "php",
-   "wordpress"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 314,
-    "pattern": "GET /wp-login.php"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 6
-   },
-   {
-    "cc": "IN",
-    "n": 2
-   },
-   {
-    "cc": "UA",
-    "n": 1
-   },
-   {
-    "cc": "SL",
-    "n": 1
-   },
-   {
-    "cc": "RU",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS59651 Alex Largman",
-    "n": 3
-   },
-   {
-    "network": "AS31898 Oracle Corporation",
-    "n": 2
-   },
-   {
-    "network": "AS26548 PureVoltage Hosting Inc.",
-    "n": 2
-   }
-  ],
-  "sample_addresses": [
-   "102.143.21.49",
-   "103.160.202.174",
-   "103.45.247.206",
-   "104.22.118.19",
-   "106.152.181.130"
   ]
  }
 ]
