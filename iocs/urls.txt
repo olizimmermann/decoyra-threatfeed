@@ -2,7 +2,7 @@
 # Payload and callback URLs attackers told the honeypots to fetch, last 7 days. Shell glue cut off;
 # proxy-check, benign, internal and single-address domains left out (see iocs.csv).
 http://100.1.98.229:49164/Mozi.m
-http://100.10.2.29:49590/Mozi.a
+http://101.228.115.235:55173/Mozi.m
 http://101.53.224.201:45761/Mozi.m
 http://101.53.225.229:59722/Mozi.m
 http://101.53.233.88:58774/Mozi.m
@@ -67,6 +67,7 @@ http://116.90.114.61:50765/Mozi.a
 http://119.157.79.170:33109/Mozi.m
 http://119.180.55.188:52582/Mozi.m
 http://119.30.116.182:37732/Mozi.a
+http://119.73.7.240:47694/Mozi.m
 http://119.73.8.246:36467/Mozi.m
 http://120.84.214.146:50750/Mozi.m
 http://122.228.231.141:33738/Mozi.m
@@ -82,6 +83,7 @@ http://139.135.41.250:51308/Mozi.a
 http://139.135.43.145:51168/Mozi.m
 http://139.135.59.171:52591/Mozi.a
 http://139.59.105.251/wei
+http://145.79.143.88/c2/worm.sh
 http://146.190.114.163/ezo
 http://151.244.234.24:65133/b/amd64
 http://151.244.234.24:65133/s/amd64
@@ -103,7 +105,6 @@ http://153.117.79.103:56800/Mozi.m
 http://153.117.79.117:54141/Mozi.m
 http://153.117.79.225:55435/Mozi.m
 http://153.117.79.67:44797/Mozi.m
-http://160.30.109.26:52241/Mozi.m
 http://162.255.251.91:48185/Mozi.m
 http://165.101.118.106:55917/Mozi.m
 http://172.168.164.59:53821/Mozi.a
@@ -114,7 +115,6 @@ http://175.107.211.99:36136/Mozi.m
 http://175.107.216.200:59986/Mozi.a
 http://175.107.217.69:35450/Mozi.m
 http://175.107.218.68:35482/Mozi.a
-http://175.107.228.198:38421/Mozi.m
 http://175.107.228.78:34096/Mozi.m
 http://175.107.3.141:57136/Mozi.m
 http://175.107.3.227:57006/Mozi.a
@@ -129,7 +129,6 @@ http://192.253.248.229:81/elox3
 http://195.234.126.251:8081/ip
 http://196.188.141.17:37847/Mozi.m
 http://196.188.141.17:53895/Mozi.m
-http://196.188.57.7:43836/Mozi.m
 http://196.189.101.82:38347/Mozi.m
 http://196.190.10.252:45968/Mozi.a
 http://196.251.102.210/8844
@@ -140,10 +139,10 @@ http://2.26.252.209:8000/p.sh
 http://2.57.122.103:28080/rsc?id=0d67a24c654eeb01&h=879c8400
 http://2.57.122.103:28080/rsc?id=5b44a6ad3dd70d52&h=6f402b98
 http://2.57.122.103:28080/rsc?id=82c9d90c6f8011fa&h=00514954
+http://2.57.122.103:28080/rsc?id=9f807fb66b6616fa&h=b5def497
 http://2.57.122.103:28080/rsc?id=b668066d5f5baa2f&h=586a2af6
-http://2.57.122.103:28080/rsc?id=cd2bdd0344c6d3f0&h=19f4dc16
-http://2.57.122.103:28080/rsc?id=d314f02bf4074eb7&h=10d6d293
 http://202.47.48.241:33724/Mozi.a
+http://202.47.48.53:51075/Mozi.m
 http://202.47.52.76:60590/Mozi.m
 http://202.70.139.141:56521/Mozi.m
 http://216.126.86.206:45403/Mozi.m
@@ -167,7 +166,6 @@ http://223.123.47.56:52929/Mozi.m
 http://223.123.71.196:34009/Mozi.m
 http://223.123.73.129:42881/Mozi.m
 http://223.166.226.192:34844/Mozi.m
-http://223.29.233.226:43918/Mozi.m
 http://37.48.254.120/arm7
 http://39.34.164.120:51117/Mozi.m
 http://39.64.165.57:37090/Mozi.a
@@ -176,16 +174,15 @@ http://5.3.163.93:2122/Mozi.m
 http://54.38.65.157:81/elox2
 http://58.115.252.48:51087/Mozi.m
 http://58.65.210.82:39884/Mozi.m
-http://59.103.104.143:34531/Mozi.m
 http://59.52.62.219:44401/Mozi.m
 http://59.96.136.147:43511/Mozi.m
 http://60.213.175.249:52627/Mozi.m
+http://61.142.38.179:8086/worm.sh
 http://64.188.91.188/wget.sh
 http://72.255.18.56:33343/Mozi.m
 http://72.255.19.167:44081/Mozi.m
 http://72.255.19.84:49625/Mozi.m
 http://72.255.3.136:53208/Mozi.m
-http://72.255.3.147:47968/Mozi.a
 http://72.255.3.166:35667/Mozi.m
 http://72.255.33.178:55440/Mozi.m
 http://77.239.124.166:9099/a639e7ed6f4ffef7
@@ -193,9 +190,11 @@ http://79.124.77.43/s
 http://85.11.167.101/arm64
 http://85.11.167.101/arm7
 http://85.11.167.101/mips
+http://85.11.167.37:8966/bztxwbmqpa5vbdt.txt&email=breezebztxwbmqpa5vbdt@test.com&comment=test
+http://85.11.167.37:8966/wbm25wfa42x7.php&email=breezewbm25wfa42x7@test.com&comment=test
+http://85.149.218.140:8085/worm.sh
 http://85.155.15.243/hog
 http://89.189.188.39:59106/Mozi.m
-http://91.92.128.226/files/hidemyass.tgz
 http://94.229.17.82:60823/Mozi.m
 http://95.137.159.62:49976/Mozi.m
 http://a7x.overflow.biz/hachk.php
@@ -237,8 +236,10 @@ http://infonewsa.kr/kb/session-670490
 http://infonewsa.kr/kb/shard-924205
 http://infonewsa.kr/kb/token-123620
 http://infonewsa.kr/ops/firewall-547241
+http://infonewsa.kr/ops/inventory-351289
 http://infonewsa.kr/ops/invoice-715310
 http://infonewsa.kr/ops/metric-538544
+http://infonewsa.kr/ops/pipeline-969341
 http://infonewsa.kr/ops/platform-783006
 http://infonewsa.kr/ops/replica-678451
 http://infonewsa.kr/ops/report-895292
