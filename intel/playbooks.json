@@ -7,8 +7,8 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon",
-  "sessions": 2758,
-  "agents": 9,
+  "sessions": 2135,
+  "agents": 6,
   "sources": 155,
   "first_seen": 1794587120.3943331,
   "last_seen": 1797584172.67905,
@@ -26,11 +26,11 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > miner > cron-persistence > cleanup > upload",
-  "sessions": 612,
-  "agents": 9,
+  "sessions": 475,
+  "agents": 6,
   "sources": 154,
   "first_seen": 1794587120.9928033,
-  "last_seen": 1797584129.5019407,
+  "last_seen": 1797733350.7463555,
   "tags": []
  },
  {
@@ -41,8 +41,8 @@
    "cleanup"
   ],
   "pattern": "shell-recon > account-change > cleanup",
-  "sessions": 111,
-  "agents": 18,
+  "sessions": 74,
+  "agents": 16,
   "sources": 40,
   "first_seen": 1796033027.6915612,
   "last_seen": 1797614530.183177,
@@ -71,10 +71,10 @@
   ],
   "pattern": "shell-recon > cleanup",
   "sessions": 22,
-  "agents": 7,
-  "sources": 93,
+  "agents": 6,
+  "sources": 94,
   "first_seen": 1794749835.0565763,
-  "last_seen": 1797705186.3150065,
+  "last_seen": 1797742538.9951434,
   "tags": []
  },
  {
@@ -85,8 +85,8 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > upload",
-  "sessions": 15,
-  "agents": 6,
+  "sessions": 14,
+  "agents": 5,
   "sources": 2,
   "first_seen": 1794668563.625231,
   "last_seen": 1797716827.510555,
@@ -121,6 +121,23 @@
   "tags": []
  },
  {
+  "id": 9919,
+  "stages": [
+   "shell-recon",
+   "miner",
+   "ssh-key-persistence",
+   "cron-persistence",
+   "cleanup"
+  ],
+  "pattern": "shell-recon > miner > ssh-key-persistence > cron-persistence > cleanup",
+  "sessions": 7,
+  "agents": 1,
+  "sources": 20,
+  "first_seen": 1794597010.407541,
+  "last_seen": 1797740883.8581522,
+  "tags": []
+ },
+ {
   "id": 8213,
   "stages": [
    "ssh-key-persistence",
@@ -133,8 +150,8 @@
    "upload"
   ],
   "pattern": "ssh-key-persistence > shell-recon > account-change > cleanup > shell-recon > cron-persistence > shell-recon > upload",
-  "sessions": 7,
-  "agents": 2,
+  "sessions": 6,
+  "agents": 1,
   "sources": 210,
   "first_seen": 1794589903.5221505,
   "last_seen": 1797716330.3265257,
@@ -170,6 +187,20 @@
   "sources": 19,
   "first_seen": 1794770834.012411,
   "last_seen": 1797522960.2116165,
+  "tags": []
+ },
+ {
+  "id": 21733,
+  "stages": [
+   "shell-recon",
+   "shell-download"
+  ],
+  "pattern": "shell-recon > shell-download",
+  "sessions": 2,
+  "agents": 2,
+  "sources": 51,
+  "first_seen": 1794654306.8881562,
+  "last_seen": 1797746564.3620734,
   "tags": []
  },
  {
