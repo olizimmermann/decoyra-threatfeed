@@ -4,10 +4,10 @@
   "name": "Scanning IP Blocks",
   "tactic": "Reconnaissance",
   "observed_as": "connected to a decoy port",
-  "events": 54141,
-  "baseline": 319654.4,
-  "change": 0.17,
-  "agents": 23,
+  "events": 52135,
+  "baseline": 318150.6,
+  "change": 0.16,
+  "agents": 17,
   "confidence": "high"
  },
  {
@@ -15,10 +15,10 @@
   "name": "Wordlist Scanning",
   "tactic": "Reconnaissance",
   "observed_as": "asked for well-known sensitive paths",
-  "events": 6716,
-  "baseline": 23992.3,
-  "change": 0.28,
-  "agents": 23,
+  "events": 6199,
+  "baseline": 23997.4,
+  "change": 0.26,
+  "agents": 13,
   "confidence": "high"
  },
  {
@@ -26,10 +26,10 @@
   "name": "Vulnerability Scanning",
   "tactic": "Reconnaissance",
   "observed_as": "sent a request that tests for a specific weakness",
-  "events": 3562,
-  "baseline": 18326.7,
+  "events": 3400,
+  "baseline": 18256.5,
   "change": 0.19,
-  "agents": 23,
+  "agents": 14,
   "confidence": "high"
  },
  {
@@ -37,10 +37,10 @@
   "name": "Search Victim-Owned Websites",
   "tactic": "Reconnaissance",
   "observed_as": "crawled the decoy website",
-  "events": 1515,
-  "baseline": 6000.0,
-  "change": 0.25,
-  "agents": 23,
+  "events": 1587,
+  "baseline": 5975.6,
+  "change": 0.27,
+  "agents": 15,
   "confidence": "high"
  },
  {
@@ -48,10 +48,10 @@
   "name": "External Remote Services",
   "tactic": "Initial Access",
   "observed_as": "tried to sign in to a remote access service",
-  "events": 24676,
-  "baseline": 123415.2,
-  "change": 0.2,
-  "agents": 23,
+  "events": 23780,
+  "baseline": 122930.9,
+  "change": 0.19,
+  "agents": 16,
   "confidence": "high"
  },
  {
@@ -59,10 +59,10 @@
   "name": "Valid Accounts",
   "tactic": "Initial Access",
   "observed_as": "used a credential planted in a decoy file, or logged in to the SSH decoy",
-  "events": 4025,
-  "baseline": 38546.0,
+  "events": 3647,
+  "baseline": 38328.4,
   "change": 0.1,
-  "agents": 23,
+  "agents": 15,
   "confidence": "high"
  },
  {
@@ -70,10 +70,10 @@
   "name": "Exploit Public-Facing Application",
   "tactic": "Initial Access",
   "observed_as": "sent an exploit for a known vulnerability or injection",
-  "events": 1034,
-  "baseline": 3732.8,
-  "change": 0.28,
-  "agents": 17,
+  "events": 1069,
+  "baseline": 3718.1,
+  "change": 0.29,
+  "agents": 13,
   "confidence": "high"
  },
  {
@@ -81,10 +81,10 @@
   "name": "Unix Shell",
   "tactic": "Execution",
   "observed_as": "request tries to run shell commands on the target",
-  "events": 8510,
-  "baseline": 58241.8,
-  "change": 0.15,
-  "agents": 23,
+  "events": 7564,
+  "baseline": 58036.0,
+  "change": 0.13,
+  "agents": 14,
   "confidence": "high"
  },
  {
@@ -92,10 +92,21 @@
   "name": "Cron",
   "tactic": "Persistence",
   "observed_as": "payload tries to write a scheduled job",
-  "events": 488,
-  "baseline": 6255.3,
-  "change": 0.08,
-  "agents": 6,
+  "events": 427,
+  "baseline": 6209.9,
+  "change": 0.07,
+  "agents": 4,
+  "confidence": "medium"
+ },
+ {
+  "id": "T1098.004",
+  "name": "SSH Authorized Keys",
+  "tactic": "Persistence",
+  "observed_as": "added a key to authorized_keys",
+  "events": 84,
+  "baseline": 355.3,
+  "change": 0.24,
+  "agents": 3,
   "confidence": "medium"
  },
  {
@@ -103,21 +114,10 @@
   "name": "Account Manipulation",
   "tactic": "Persistence",
   "observed_as": "changed a password or an account",
-  "events": 98,
-  "baseline": 724.4,
-  "change": 0.14,
-  "agents": 16,
-  "confidence": "high"
- },
- {
-  "id": "T1098.004",
-  "name": "SSH Authorized Keys",
-  "tactic": "Persistence",
-  "observed_as": "added a key to authorized_keys",
-  "events": 85,
-  "baseline": 358.5,
-  "change": 0.24,
-  "agents": 3,
+  "events": 56,
+  "baseline": 728.0,
+  "change": 0.08,
+  "agents": 8,
   "confidence": "medium"
  },
  {
@@ -125,10 +125,10 @@
   "name": "File Deletion",
   "tactic": "Stealth",
   "observed_as": "deleted files or logs",
-  "events": 806,
-  "baseline": 7283.3,
-  "change": 0.11,
-  "agents": 18,
+  "events": 700,
+  "baseline": 7246.5,
+  "change": 0.1,
+  "agents": 13,
   "confidence": "high"
  },
  {
@@ -136,10 +136,10 @@
   "name": "Clear Command History",
   "tactic": "Stealth",
   "observed_as": "tried to erase the shell history",
-  "events": 85,
-  "baseline": 494.8,
-  "change": 0.18,
-  "agents": 17,
+  "events": 51,
+  "baseline": 498.8,
+  "change": 0.11,
+  "agents": 9,
   "confidence": "high"
  },
  {
@@ -147,10 +147,10 @@
   "name": "Linux and Mac Permissions",
   "tactic": "Defense Impairment",
   "observed_as": "made a file executable or immutable",
-  "events": 145,
-  "baseline": 685.8,
-  "change": 0.21,
-  "agents": 5,
+  "events": 144,
+  "baseline": 679.7,
+  "change": 0.22,
+  "agents": 6,
   "confidence": "medium"
  },
  {
@@ -158,10 +158,10 @@
   "name": "Password Guessing",
   "tactic": "Credential Access",
   "observed_as": "tried user name and password pairs",
-  "events": 29355,
-  "baseline": 183636.6,
-  "change": 0.16,
-  "agents": 23,
+  "events": 27997,
+  "baseline": 182756.2,
+  "change": 0.15,
+  "agents": 16,
   "confidence": "high"
  },
  {
@@ -169,10 +169,10 @@
   "name": "Credentials In Files",
   "tactic": "Credential Access",
   "observed_as": "asked for files that usually hold secrets",
-  "events": 1817,
-  "baseline": 9570.9,
-  "change": 0.19,
-  "agents": 15,
+  "events": 1670,
+  "baseline": 9563.7,
+  "change": 0.17,
+  "agents": 12,
   "confidence": "high"
  },
  {
@@ -180,10 +180,10 @@
   "name": "System Information Discovery",
   "tactic": "Discovery",
   "observed_as": "asked for the system, CPU, memory or GPU",
-  "events": 3075,
-  "baseline": 25863.5,
-  "change": 0.12,
-  "agents": 19,
+  "events": 2579,
+  "baseline": 25743.2,
+  "change": 0.1,
+  "agents": 13,
   "confidence": "high"
  },
  {
@@ -191,21 +191,21 @@
   "name": "Process Discovery",
   "tactic": "Discovery",
   "observed_as": "listed running processes",
-  "events": 576,
-  "baseline": 6512.5,
-  "change": 0.09,
+  "events": 529,
+  "baseline": 6465.7,
+  "change": 0.08,
   "agents": 11,
-  "confidence": "medium"
+  "confidence": "high"
  },
  {
   "id": "T1083",
   "name": "File and Directory Discovery",
   "tactic": "Discovery",
   "observed_as": "listed or searched files",
-  "events": 316,
-  "baseline": 1329.8,
-  "change": 0.24,
-  "agents": 16,
+  "events": 224,
+  "baseline": 1344.9,
+  "change": 0.17,
+  "agents": 12,
   "confidence": "high"
  },
  {
@@ -213,10 +213,10 @@
   "name": "System Owner/User Discovery",
   "tactic": "Discovery",
   "observed_as": "asked which user it is",
-  "events": 60,
-  "baseline": 1538.9,
-  "change": 0.04,
-  "agents": 8,
+  "events": 50,
+  "baseline": 1526.6,
+  "change": 0.03,
+  "agents": 4,
   "confidence": "medium"
  },
  {
@@ -224,21 +224,21 @@
   "name": "System Network Configuration Discovery",
   "tactic": "Discovery",
   "observed_as": "asked for network interfaces or routes",
-  "events": 35,
-  "baseline": 203.4,
-  "change": 0.18,
-  "agents": 6,
-  "confidence": "medium"
+  "events": 42,
+  "baseline": 201.5,
+  "change": 0.22,
+  "agents": 11,
+  "confidence": "high"
  },
  {
   "id": "T1105",
   "name": "Ingress Tool Transfer",
   "tactic": "Command and Control",
   "observed_as": "request tells the target to download a tool, or a file was uploaded to the decoy",
-  "events": 1274,
-  "baseline": 16247.7,
-  "change": 0.08,
-  "agents": 14,
+  "events": 1152,
+  "baseline": 16128.0,
+  "change": 0.07,
+  "agents": 11,
   "confidence": "high"
  },
  {
@@ -246,10 +246,10 @@
   "name": "Proxy",
   "tactic": "Command and Control",
   "observed_as": "tried to use the decoy as a proxy",
-  "events": 837,
-  "baseline": 10766.5,
+  "events": 818,
+  "baseline": 10687.3,
   "change": 0.08,
-  "agents": 20,
+  "agents": 12,
   "confidence": "high"
  },
  {
@@ -257,10 +257,10 @@
   "name": "Compute Hijacking",
   "tactic": "Impact",
   "observed_as": "tried to start a cryptocurrency miner",
-  "events": 481,
-  "baseline": 6064.3,
-  "change": 0.08,
-  "agents": 6,
+  "events": 421,
+  "baseline": 6020.5,
+  "change": 0.07,
+  "agents": 4,
   "confidence": "medium"
  }
 ]
