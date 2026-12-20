@@ -7,7 +7,7 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon",
-  "sessions": 1919,
+  "sessions": 1811,
   "agents": 3,
   "sources": 155,
   "first_seen": 1794587120.3943331,
@@ -26,7 +26,7 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > miner > cron-persistence > cleanup > upload",
-  "sessions": 415,
+  "sessions": 392,
   "agents": 4,
   "sources": 154,
   "first_seen": 1794587120.9928033,
@@ -56,11 +56,11 @@
    "cleanup"
   ],
   "pattern": "shell-recon > account-change > cleanup",
-  "sessions": 39,
-  "agents": 7,
+  "sessions": 40,
+  "agents": 8,
   "sources": 40,
   "first_seen": 1796033027.6915612,
-  "last_seen": 1797769849.8784416,
+  "last_seen": 1797772851.4004767,
   "tags": []
  },
  {
@@ -70,11 +70,11 @@
    "cleanup"
   ],
   "pattern": "shell-recon > cleanup",
-  "sessions": 28,
-  "agents": 10,
-  "sources": 96,
+  "sessions": 36,
+  "agents": 12,
+  "sources": 97,
   "first_seen": 1794749835.0565763,
-  "last_seen": 1797764575.8625753,
+  "last_seen": 1797781913.1846607,
   "tags": []
  },
  {
@@ -85,11 +85,28 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > upload",
-  "sessions": 15,
-  "agents": 5,
+  "sessions": 18,
+  "agents": 6,
   "sources": 2,
   "first_seen": 1794668563.625231,
-  "last_seen": 1797770933.3157136,
+  "last_seen": 1797785961.3024895,
+  "tags": []
+ },
+ {
+  "id": 9919,
+  "stages": [
+   "shell-recon",
+   "miner",
+   "ssh-key-persistence",
+   "cron-persistence",
+   "cleanup"
+  ],
+  "pattern": "shell-recon > miner > ssh-key-persistence > cron-persistence > cleanup",
+  "sessions": 9,
+  "agents": 2,
+  "sources": 21,
+  "first_seen": 1794597010.407541,
+  "last_seen": 1797785707.3996131,
   "tags": []
  },
  {
@@ -107,20 +124,17 @@
   "tags": []
  },
  {
-  "id": 9919,
+  "id": 38193,
   "stages": [
    "shell-recon",
-   "miner",
-   "ssh-key-persistence",
-   "cron-persistence",
-   "cleanup"
+   "account-change"
   ],
-  "pattern": "shell-recon > miner > ssh-key-persistence > cron-persistence > cleanup",
-  "sessions": 7,
-  "agents": 1,
-  "sources": 20,
-  "first_seen": 1794597010.407541,
-  "last_seen": 1797740883.8581522,
+  "pattern": "shell-recon > account-change",
+  "sessions": 5,
+  "agents": 3,
+  "sources": 41,
+  "first_seen": 1794740676.111122,
+  "last_seen": 1797787759.985058,
   "tags": []
  },
  {
@@ -141,20 +155,6 @@
   "sources": 210,
   "first_seen": 1794589903.5221505,
   "last_seen": 1797716330.3265257,
-  "tags": []
- },
- {
-  "id": 38193,
-  "stages": [
-   "shell-recon",
-   "account-change"
-  ],
-  "pattern": "shell-recon > account-change",
-  "sessions": 3,
-  "agents": 2,
-  "sources": 41,
-  "first_seen": 1794740676.111122,
-  "last_seen": 1797610804.3984742,
   "tags": []
  },
  {

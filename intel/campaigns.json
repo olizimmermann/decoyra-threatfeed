@@ -1,11 +1,11 @@
 [
  {
   "id": "b8b7f32135",
-  "addresses": 577,
-  "events": 1485,
-  "agents": 10,
-  "first_seen": 1797168978.6859152,
-  "last_seen": 1797773199.3524532,
+  "addresses": 576,
+  "events": 1478,
+  "agents": 12,
+  "first_seen": 1797188807.5822716,
+  "last_seen": 1797787015.914429,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -24,7 +24,7 @@
    },
    {
     "cc": "VE",
-    "n": 83
+    "n": 82
    },
    {
     "cc": "BR",
@@ -32,7 +32,7 @@
    },
    {
     "cc": "IN",
-    "n": 44
+    "n": 43
    },
    {
     "cc": "MZ",
@@ -50,7 +50,7 @@
    },
    {
     "network": "AS9829 Bharat Sanchar Nigam Ltd",
-    "n": 30
+    "n": 29
    }
   ],
   "sample_addresses": [
@@ -63,11 +63,11 @@
  },
  {
   "id": "056f900063",
-  "addresses": 45,
-  "events": 93,
+  "addresses": 46,
+  "events": 95,
   "agents": 10,
-  "first_seen": 1797170558.4758523,
-  "last_seen": 1797769621.4484534,
+  "first_seen": 1797192423.7767165,
+  "last_seen": 1797791338.951713,
   "tags": [
    "llm-endpoint"
   ],
@@ -81,7 +81,7 @@
   "countries": [
    {
     "cc": "US",
-    "n": 14
+    "n": 15
    },
    {
     "cc": "CN",
@@ -124,11 +124,11 @@
  },
  {
   "id": "1468b5bd56",
-  "addresses": 34,
-  "events": 48,
-  "agents": 13,
+  "addresses": 35,
+  "events": 51,
+  "agents": 16,
   "first_seen": 1797227475.2269921,
-  "last_seen": 1797772539.3853946,
+  "last_seen": 1797782470.087051,
   "tags": [
    "admin-panel"
   ],
@@ -142,30 +142,30 @@
   "countries": [
    {
     "cc": "BE",
-    "n": 34
+    "n": 35
    }
   ],
   "networks": [
    {
     "network": "AS15169 Google LLC",
-    "n": 34
+    "n": 35
    }
   ],
   "sample_addresses": [
    "35.206.133.85",
    "35.206.135.88",
+   "35.206.145.105",
    "35.206.151.143",
-   "35.206.158.12",
-   "35.206.160.252"
+   "35.206.158.12"
   ]
  },
  {
   "id": "0637e74295",
-  "addresses": 31,
-  "events": 39,
-  "agents": 9,
+  "addresses": 34,
+  "events": 42,
+  "agents": 11,
   "first_seen": 1797228187.8676128,
-  "last_seen": 1797767662.3874094,
+  "last_seen": 1797789592.1282606,
   "tags": [
    "env-secrets"
   ],
@@ -179,11 +179,11 @@
   "countries": [
    {
     "cc": "US",
-    "n": 11
+    "n": 12
    },
    {
     "cc": "HK",
-    "n": 6
+    "n": 7
    },
    {
     "cc": "DE",
@@ -191,7 +191,7 @@
    },
    {
     "cc": "KR",
-    "n": 2
+    "n": 3
    },
    {
     "cc": "VN",
@@ -201,7 +201,7 @@
   "networks": [
    {
     "network": "AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-    "n": 30
+    "n": 33
    },
    {
     "network": "AS21859 Zenlayer Inc",
@@ -413,11 +413,11 @@
  },
  {
   "id": "e9afe62248",
-  "addresses": 14,
-  "events": 14,
-  "agents": 6,
+  "addresses": 15,
+  "events": 15,
+  "agents": 7,
   "first_seen": 1797362113.1889994,
-  "last_seen": 1797768916.5470507,
+  "last_seen": 1797781708.1301916,
   "tags": [
    "command-injection",
    "cve-2018-10561",
@@ -435,7 +435,7 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 13
+    "n": 14
    },
    {
     "cc": "CN",
@@ -460,46 +460,61 @@
    "103.82.120.86",
    "103.82.252.21",
    "111.92.152.80",
-   "153.117.14.25",
-   "153.117.15.143"
+   "119.160.214.163",
+   "153.117.14.25"
   ]
  },
  {
-  "id": "f48fd17ecf",
+  "id": "675d4c474c",
   "addresses": 12,
-  "events": 15,
-  "agents": 5,
-  "first_seen": 1797389431.0669744,
-  "last_seen": 1797743218.0348094,
+  "events": 12,
+  "agents": 11,
+  "first_seen": 1797443764.5901823,
+  "last_seen": 1797785041.3993516,
   "tags": [
-   "admin-panel",
-   "telnet"
+   "open-proxy-test"
   ],
   "cves": [],
   "patterns": [
    {
-    "id": 386651,
-    "pattern": "telnet:23 GET /admin/v2/clusters HTTP/1.1\\x0d\\x0aHost: {n}.{n}.{n}.{n}:2"
+    "id": 30605,
+    "pattern": "CONNECT /"
    }
   ],
   "countries": [
    {
-    "cc": "BE",
-    "n": 12
+    "cc": "US",
+    "n": 6
+   },
+   {
+    "cc": "SG",
+    "n": 2
+   },
+   {
+    "cc": "CA",
+    "n": 2
+   },
+   {
+    "cc": "IN",
+    "n": 1
+   },
+   {
+    "cc": "DE",
+    "n": 1
    }
   ],
   "networks": [
    {
-    "network": "AS15169 Google LLC",
+    "network": "AS14061 DigitalOcean, LLC",
     "n": 12
    }
   ],
   "sample_addresses": [
-   "35.206.140.3",
-   "35.206.171.199",
-   "35.206.183.112",
-   "35.210.10.117",
-   "35.210.158.251"
+   "138.197.168.137",
+   "143.198.139.35",
+   "157.230.141.117",
+   "157.230.250.128",
+   "159.89.161.243"
   ]
  },
  {
@@ -682,9 +697,9 @@
  {
   "id": "4ebfcf2249",
   "addresses": 11,
-  "events": 47,
+  "events": 46,
   "agents": 4,
-  "first_seen": 1797181465.3087027,
+  "first_seen": 1797192015.3043275,
   "last_seen": 1797704640.5311599,
   "tags": [
    "open-proxy-test"
@@ -714,6 +729,44 @@
    "204.188.251.69",
    "204.188.251.70",
    "208.98.50.196"
+  ]
+ },
+ {
+  "id": "f48fd17ecf",
+  "addresses": 11,
+  "events": 14,
+  "agents": 5,
+  "first_seen": 1797389431.0669744,
+  "last_seen": 1797743218.0348094,
+  "tags": [
+   "admin-panel",
+   "telnet"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 386651,
+    "pattern": "telnet:23 GET /admin/v2/clusters HTTP/1.1\\x0d\\x0aHost: {n}.{n}.{n}.{n}:2"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "BE",
+    "n": 11
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS15169 Google LLC",
+    "n": 11
+   }
+  ],
+  "sample_addresses": [
+   "35.206.140.3",
+   "35.206.171.199",
+   "35.206.183.112",
+   "35.210.10.117",
+   "35.210.158.251"
   ]
  },
  {
@@ -812,6 +865,104 @@
   ]
  },
  {
+  "id": "2ef6aa6617",
+  "addresses": 9,
+  "events": 80,
+  "agents": 12,
+  "first_seen": 1797346393.622558,
+  "last_seen": 1797787309.2883909,
+  "tags": [
+   "env-secrets"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 85,
+    "pattern": "GET /.env"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "HK",
+    "n": 2
+   },
+   {
+    "cc": "AD",
+    "n": 2
+   },
+   {
+    "cc": "US",
+    "n": 1
+   },
+   {
+    "cc": "UA",
+    "n": 1
+   },
+   {
+    "cc": "LV",
+    "n": 1
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS48090 TECHOFF SRV LIMITED",
+    "n": 2
+   },
+   {
+    "network": "AS60223 Netiface Limited",
+    "n": 1
+   },
+   {
+    "network": "AS48693 Rices Privately owned enterprise",
+    "n": 1
+   }
+  ],
+  "sample_addresses": [
+   "185.242.3.12",
+   "189.24.123.68",
+   "189.24.123.72",
+   "194.38.21.22",
+   "37.128.207.84"
+  ]
+ },
+ {
+  "id": "bbe5768b51",
+  "addresses": 9,
+  "events": 9,
+  "agents": 5,
+  "first_seen": 1797371120.1837578,
+  "last_seen": 1797785665.9965472,
+  "tags": [
+   "admin-panel"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 3035,
+    "pattern": "GET /admin/index.html"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 9
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS396982 Google LLC",
+    "n": 9
+   }
+  ],
+  "sample_addresses": [
+   "216.180.246.104",
+   "216.180.246.15",
+   "216.180.246.159",
+   "216.180.246.197",
+   "216.180.246.208"
+  ]
+ },
+ {
   "id": "9828999148",
   "addresses": 9,
   "events": 9,
@@ -847,134 +998,6 @@
    "35.206.150.39",
    "35.210.112.85",
    "35.210.138.95"
-  ]
- },
- {
-  "id": "1e26edd3fc",
-  "addresses": 8,
-  "events": 8,
-  "agents": 4,
-  "first_seen": 1797381996.2420733,
-  "last_seen": 1797495427.8778784,
-  "tags": [
-   "admin-panel"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 5669,
-    "pattern": "GET /manager/html"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 8
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS8075 Microsoft Corporation",
-    "n": 8
-   }
-  ],
-  "sample_addresses": [
-   "135.119.19.244",
-   "172.172.161.242",
-   "20.169.84.52",
-   "20.46.243.18",
-   "20.55.77.20"
-  ]
- },
- {
-  "id": "bbe5768b51",
-  "addresses": 8,
-  "events": 8,
-  "agents": 5,
-  "first_seen": 1797371120.1837578,
-  "last_seen": 1797747076.2812676,
-  "tags": [
-   "admin-panel"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 3035,
-    "pattern": "GET /admin/index.html"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 8
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS396982 Google LLC",
-    "n": 8
-   }
-  ],
-  "sample_addresses": [
-   "216.180.246.15",
-   "216.180.246.159",
-   "216.180.246.197",
-   "216.180.246.208",
-   "216.180.246.231"
-  ]
- },
- {
-  "id": "0be9c0702e",
-  "addresses": 8,
-  "events": 47,
-  "agents": 6,
-  "first_seen": 1797348152.367242,
-  "last_seen": 1797771954.0590756,
-  "tags": [
-   "admin-panel",
-   "vpn-gateway"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 3035,
-    "pattern": "GET /admin/index.html"
-   },
-   {
-    "id": 17614,
-    "pattern": "GET /+cscoe+/logon.html"
-   },
-   {
-    "id": 17943,
-    "pattern": "GET /remote/login"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "FR",
-    "n": 7
-   },
-   {
-    "cc": "US",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS12876 Scaleway SAS",
-    "n": 7
-   },
-   {
-    "network": "AS396982 Google LLC",
-    "n": 1
-   }
-  ],
-  "sample_addresses": [
-   "216.180.246.87",
-   "51.159.125.199",
-   "62.210.142.148",
-   "62.210.142.159",
-   "62.210.142.173"
   ]
  }
 ]
