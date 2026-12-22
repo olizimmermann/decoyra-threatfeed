@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--2cdbf538-8a79-55dd-b03f-6b9dbb41190a",
+ "id": "bundle--71af2597-b0b5-500d-ac83-bddf9eb8d4fd",
  "objects": [
   {
    "type": "identity",
@@ -11,6 +11,23 @@
    "name": "Decoyra honeypot fleet",
    "identity_class": "system",
    "contact_information": "https://decoyra.net"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--157f5222-0c4e-5187-8ce8-3f38cef66937",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-22T23:23:47.000Z",
+   "modified": "2026-12-22T23:23:47.000Z",
+   "name": "Blocked address (intruder)",
+   "description": "score 125",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '78.159.121.136']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T23:23:47.000Z",
+   "valid_until": "2026-12-24T23:23:47.000Z"
   },
   {
    "type": "indicator",
@@ -4448,23 +4465,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-21T23:27:31.000Z",
    "valid_until": "2026-12-25T23:27:31.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--02142410-a123-5c2d-a04a-b61a63386906",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:18:29.000Z",
-   "modified": "2026-12-21T23:18:29.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 108",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '172.176.222.101']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:18:29.000Z",
-   "valid_until": "2026-12-22T23:18:29.000Z"
   },
   {
    "type": "indicator",

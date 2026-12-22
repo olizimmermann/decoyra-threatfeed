@@ -194,6 +194,7 @@
 /ip firewall address-list add list=decoyra address=78.107.31.154 comment=decoyra
 /ip firewall address-list add list=decoyra address=78.142.18.187 comment=decoyra
 /ip firewall address-list add list=decoyra address=78.155.66.30 comment=decoyra
+/ip firewall address-list add list=decoyra address=78.159.121.136 comment=decoyra
 /ip firewall address-list add list=decoyra address=79.122.52.44 comment=decoyra
 /ip firewall address-list add list=decoyra address=79.124.8.96 comment=decoyra
 /ip firewall address-list add list=decoyra address=79.124.58.218 comment=decoyra
@@ -358,7 +359,6 @@
 /ip firewall address-list add list=decoyra address=171.231.194.84 comment=decoyra
 /ip firewall address-list add list=decoyra address=171.243.14.77 comment=decoyra
 /ip firewall address-list add list=decoyra address=171.244.201.80 comment=decoyra
-/ip firewall address-list add list=decoyra address=172.176.222.101 comment=decoyra
 /ip firewall address-list add list=decoyra address=172.204.18.99 comment=decoyra
 /ip firewall address-list add list=decoyra address=173.183.205.82 comment=decoyra
 /ip firewall address-list add list=decoyra address=173.212.216.242 comment=decoyra
