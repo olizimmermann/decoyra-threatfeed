@@ -87,6 +87,7 @@ The honeypots never fetch these URLs or run the files.
 | `intel/campaigns.json` | address groups that use the same technique set |
 | `intel/attack.json` | MITRE ATT&CK techniques observed |
 | `intel/playbooks.json` | what intruders do after logging in to the SSH decoy, step by step |
+| `intel/situation.json` | what stands out in the last 24 hours: attack volume against its usual level, and what is attacked more than usual |
 | `reports/latest.md` | rule-built 7-day situation report |
 | `stats.json` | counts and time of the last update |
 

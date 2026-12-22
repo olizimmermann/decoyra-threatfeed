@@ -57,8 +57,9 @@ DOMAIN = re.sub(r"^https?://", "", DOMAIN).strip("/")
 CTX = ssl.create_default_context()
 
 
-def get(path: str) -> bytes:
-    """GET one endpoint. Errors name the path only, never the host or the token."""
+def get(path: str, optional: bool = False) -> bytes | None:
+    """GET one endpoint. Errors name the path only, never the host or the token. `optional`: None when the central does not
+    know the path (one that is not updated yet) or the token may not read it."""
     req = urllib.request.Request(f"https://{DOMAIN}/api/v1/{path}",
                                  headers={"Authorization": "Bearer " + TOKEN, "User-Agent": "decoyra-threatfeed/1"})
     for attempt in range(3):
@@ -66,6 +67,8 @@ def get(path: str) -> bytes:
             with urllib.request.urlopen(req, timeout=60, context=CTX) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
+            if optional and e.code in (403, 404):
+                return None
             if e.code < 500 or attempt == 2:
                 die(f"{path.split('?')[0]}: HTTP {e.code}")
         except Exception as e:  # noqa: BLE001 - TLS, DNS, timeouts
@@ -149,10 +152,12 @@ attack = get_json("intel/attack?hours=168")
 playbooks = get_json("intel/playbooks?hours=168")
 suricata = get(f"intel/rules?format=suricata&hours=168&min_sources=5&min_agents=2").decode()
 report_md = get("intel/report?hours=168&format=md").decode()
+day_report = get_json("intel/report?hours=24")        # only the table "technologies" is taken from it
+load_raw = get("intel/load", optional=True)
 targets = get_json("intel/targets?hours=168")      # read only to scrub agent locations; never written
 
 for name, val, typ in (("misp", misp_src, dict), ("stix", stix, dict), ("iocs", iocs, list), ("exploits", exploits, list),
-                       ("campaigns", campaigns, list), ("attack", attack, (list, dict)), ("playbooks", playbooks, (list, dict)),
+                       ("campaigns", campaigns, list), ("attack", attack, (list, dict)), ("playbooks", playbooks, (list, dict)), ("report of the day", day_report, dict),
                        ("targets", targets, list)):
     if not isinstance(val, typ):
         die(f"{name}: unexpected shape")
@@ -370,6 +375,27 @@ out["intel/cves.json"] = json.dumps(exploits, indent=1) + "\n"
 out["intel/campaigns.json"] = json.dumps(campaigns, indent=1) + "\n"
 out["intel/attack.json"] = json.dumps(attack, indent=1) + "\n"
 out["intel/playbooks.json"] = json.dumps(playbooks, indent=1) + "\n"
+
+
+# What stands out right now, for the situation light on decoyra.net: the load on the whole fleet as a multiple of its usual
+# level, and what is attacked more than usual. Fixed names and numbers only.
+def situation(load, report: dict) -> dict:
+    out_load = None
+    if isinstance(load, dict) and load.get("level") in ("green", "yellow", "red") and isinstance(load.get("multiple"), (int, float)):
+        out_load = {"level": load["level"], "multiple": round(float(load["multiple"]), 1)}
+    rows = []
+    for t in report.get("technologies") or []:
+        if isinstance(t, dict) and re.fullmatch(r"[a-z0-9-]{2,32}", str(t.get("tag", ""))) and isinstance(t.get("events"), int):
+            change = t.get("change")
+            rows.append({"tag": t["tag"], "events_24h": t["events"], "change": round(float(change), 2) if isinstance(change, (int, float)) else None})
+    return {"hours": 24, "load": out_load, "technologies": rows}
+
+
+try:
+    load_now = json.loads(load_raw) if load_raw else None
+except ValueError:
+    load_now = None                       # the light is an extra: it never stops the lists
+out["intel/situation.json"] = json.dumps(situation(load_now, day_report), indent=1) + "\n"
 
 # Situation report without anything that locates the honeypots.
 places = {str(t.get(k, "")).strip() for t in targets for k in ("name", "place")} - {""}
