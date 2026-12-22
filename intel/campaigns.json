@@ -1,11 +1,11 @@
 [
  {
   "id": "b8b7f32135",
-  "addresses": 559,
-  "events": 1440,
+  "addresses": 556,
+  "events": 1431,
   "agents": 17,
-  "first_seen": 1797298521.5620003,
-  "last_seen": 1797899727.7379308,
+  "first_seen": 1797333924.3505769,
+  "last_seen": 1797927158.1704714,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -20,7 +20,7 @@
   "countries": [
    {
     "cc": "AR",
-    "n": 139
+    "n": 140
    },
    {
     "cc": "VE",
@@ -63,11 +63,11 @@
  },
  {
   "id": "056f900063",
-  "addresses": 57,
-  "events": 139,
+  "addresses": 56,
+  "events": 141,
   "agents": 17,
-  "first_seen": 1797307696.267574,
-  "last_seen": 1797900744.8607297,
+  "first_seen": 1797330507.866587,
+  "last_seen": 1797927987.420894,
   "tags": [
    "llm-endpoint"
   ],
@@ -85,14 +85,14 @@
    },
    {
     "cc": "CN",
-    "n": 11
-   },
-   {
-    "cc": "DE",
-    "n": 5
+    "n": 12
    },
    {
     "cc": "NL",
+    "n": 4
+   },
+   {
+    "cc": "DE",
     "n": 4
    },
    {
@@ -102,11 +102,11 @@
   ],
   "networks": [
    {
-    "network": "AS16509 Amazon.com, Inc.",
-    "n": 5
+    "network": "AS31898 Oracle Corporation",
+    "n": 4
    },
    {
-    "network": "AS31898 Oracle Corporation",
+    "network": "AS16509 Amazon.com, Inc.",
     "n": 4
    },
    {
@@ -123,11 +123,87 @@
   ]
  },
  {
+  "id": "18ce39d260",
+  "addresses": 52,
+  "events": 53,
+  "agents": 17,
+  "first_seen": 1797375093.1807315,
+  "last_seen": 1797915543.279749,
+  "tags": [
+   "cve-2025-31324"
+  ],
+  "cves": [
+   "CVE-2025-31324"
+  ],
+  "patterns": [
+   {
+    "id": 631,
+    "pattern": "GET /developmentserver/metadatauploader"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 52
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS8075 Microsoft Corporation",
+    "n": 52
+   }
+  ],
+  "sample_addresses": [
+   "135.119.20.32",
+   "135.119.91.133",
+   "135.233.115.110",
+   "172.208.65.170",
+   "172.212.227.98"
+  ]
+ },
+ {
+  "id": "1468b5bd56",
+  "addresses": 50,
+  "events": 89,
+  "agents": 17,
+  "first_seen": 1797387563.2489996,
+  "last_seen": 1797930151.7291684,
+  "tags": [
+   "admin-panel"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 71401,
+    "pattern": "GET /admin/v2/clusters"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "BE",
+    "n": 50
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS15169 Google LLC",
+    "n": 50
+   }
+  ],
+  "sample_addresses": [
+   "35.206.132.190",
+   "35.206.133.85",
+   "35.206.135.88",
+   "35.206.139.159",
+   "35.206.145.105"
+  ]
+ },
+ {
   "id": "0637e74295",
   "addresses": 49,
-  "events": 59,
+  "events": 58,
   "agents": 15,
-  "first_seen": 1797298523.281414,
+  "first_seen": 1797370517.8668153,
   "last_seen": 1797899603.3828423,
   "tags": [
    "env-secrets"
@@ -184,158 +260,12 @@
   ]
  },
  {
-  "id": "18ce39d260",
-  "addresses": 40,
-  "events": 41,
-  "agents": 17,
-  "first_seen": 1797301915.2815833,
-  "last_seen": 1797825390.7493181,
-  "tags": [
-   "cve-2025-31324"
-  ],
-  "cves": [
-   "CVE-2025-31324"
-  ],
-  "patterns": [
-   {
-    "id": 631,
-    "pattern": "GET /developmentserver/metadatauploader"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "US",
-    "n": 40
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS8075 Microsoft Corporation",
-    "n": 40
-   }
-  ],
-  "sample_addresses": [
-   "135.119.20.32",
-   "135.119.91.133",
-   "135.233.115.110",
-   "172.208.65.170",
-   "172.212.227.98"
-  ]
- },
- {
-  "id": "e569142454",
-  "addresses": 39,
-  "events": 14283,
-  "agents": 1,
-  "first_seen": 1797868948.9406335,
-  "last_seen": 1797903267.695496,
-  "tags": [
-   "credential-attack",
-   "vpn-gateway"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 17746,
-    "pattern": "GET /global-protect/login.esp"
-   },
-   {
-    "id": 139339,
-    "pattern": "POST /remote/logincheck"
-   },
-   {
-    "id": 139340,
-    "pattern": "GET /remote/logincheck"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "VU",
-    "n": 10
-   },
-   {
-    "cc": "IL",
-    "n": 10
-   },
-   {
-    "cc": "KZ",
-    "n": 9
-   },
-   {
-    "cc": "NL",
-    "n": 8
-   },
-   {
-    "cc": "DE",
-    "n": 2
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS213474 HomeLine Broadband LLC",
-    "n": 10
-   },
-   {
-    "network": "AS211486 Alferov Aleksey Aleksandrovich",
-    "n": 10
-   },
-   {
-    "network": "AS205997 Vlad Cojuhari",
-    "n": 9
-   }
-  ],
-  "sample_addresses": [
-   "138.226.239.3",
-   "138.226.239.50",
-   "138.226.239.51",
-   "138.226.239.52",
-   "138.226.239.53"
-  ]
- },
- {
-  "id": "1468b5bd56",
-  "addresses": 39,
-  "events": 68,
-  "agents": 17,
-  "first_seen": 1797305670.0301528,
-  "last_seen": 1797833690.9268267,
-  "tags": [
-   "admin-panel"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 71401,
-    "pattern": "GET /admin/v2/clusters"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "BE",
-    "n": 39
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS15169 Google LLC",
-    "n": 39
-   }
-  ],
-  "sample_addresses": [
-   "35.206.132.190",
-   "35.206.133.85",
-   "35.206.135.88",
-   "35.206.145.105",
-   "35.206.150.95"
-  ]
- },
- {
   "id": "b7653d1284",
-  "addresses": 37,
-  "events": 37,
+  "addresses": 40,
+  "events": 40,
   "agents": 15,
   "first_seen": 1797407946.8847847,
-  "last_seen": 1797898266.309932,
+  "last_seen": 1797910731.77519,
   "tags": [
    "admin-panel",
    "iot-router"
@@ -350,7 +280,7 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 25
+    "n": 28
    },
    {
     "cc": "CN",
@@ -372,7 +302,7 @@
   "networks": [
    {
     "network": "AS9541 Cyber Internet Services (Private) Limited",
-    "n": 12
+    "n": 15
    },
    {
     "network": "AS4837 CHINA UNICOM China169 Backbone",
@@ -392,9 +322,79 @@
   ]
  },
  {
+  "id": "e569142454",
+  "addresses": 37,
+  "events": 26014,
+  "agents": 1,
+  "first_seen": 1797868948.9406335,
+  "last_seen": 1797930372.1528277,
+  "tags": [
+   "credential-attack",
+   "vpn-gateway"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 17746,
+    "pattern": "GET /global-protect/login.esp"
+   },
+   {
+    "id": 139339,
+    "pattern": "POST /remote/logincheck"
+   },
+   {
+    "id": 139340,
+    "pattern": "GET /remote/logincheck"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "IL",
+    "n": 10
+   },
+   {
+    "cc": "KZ",
+    "n": 9
+   },
+   {
+    "cc": "VU",
+    "n": 8
+   },
+   {
+    "cc": "NL",
+    "n": 8
+   },
+   {
+    "cc": "DE",
+    "n": 2
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS211486 Alferov Aleksey Aleksandrovich",
+    "n": 10
+   },
+   {
+    "network": "AS205997 Vlad Cojuhari",
+    "n": 9
+   },
+   {
+    "network": "AS213474 HomeLine Broadband LLC",
+    "n": 8
+   }
+  ],
+  "sample_addresses": [
+   "138.226.239.3",
+   "138.226.239.50",
+   "138.226.239.51",
+   "138.226.239.52",
+   "138.226.239.53"
+  ]
+ },
+ {
   "id": "2e89352f2b",
-  "addresses": 33,
-  "events": 33,
+  "addresses": 30,
+  "events": 30,
   "agents": 16,
   "first_seen": 1797326883.6750019,
   "last_seen": 1797810000.2940946,
@@ -411,13 +411,13 @@
   "countries": [
    {
     "cc": "US",
-    "n": 33
+    "n": 30
    }
   ],
   "networks": [
    {
     "network": "AS8075 Microsoft Corporation",
-    "n": 33
+    "n": 30
    }
   ],
   "sample_addresses": [
@@ -430,11 +430,11 @@
  },
  {
   "id": "bbe5768b51",
-  "addresses": 28,
-  "events": 28,
+  "addresses": 29,
+  "events": 29,
   "agents": 12,
   "first_seen": 1797371120.1837578,
-  "last_seen": 1797900710.9897425,
+  "last_seen": 1797926746.7656307,
   "tags": [
    "admin-panel"
   ],
@@ -448,13 +448,13 @@
   "countries": [
    {
     "cc": "US",
-    "n": 28
+    "n": 29
    }
   ],
   "networks": [
    {
     "network": "AS396982 Google LLC",
-    "n": 28
+    "n": 29
    }
   ],
   "sample_addresses": [
@@ -467,11 +467,11 @@
  },
  {
   "id": "e9afe62248",
-  "addresses": 25,
-  "events": 25,
-  "agents": 11,
+  "addresses": 27,
+  "events": 27,
+  "agents": 12,
   "first_seen": 1797362113.1889994,
-  "last_seen": 1797900801.1298282,
+  "last_seen": 1797911115.57248,
   "tags": [
    "command-injection",
    "cve-2018-10561",
@@ -489,11 +489,11 @@
   "countries": [
    {
     "cc": "PK",
-    "n": 21
+    "n": 22
    },
    {
     "cc": "CN",
-    "n": 2
+    "n": 3
    },
    {
     "cc": "UA",
@@ -514,7 +514,7 @@
     "n": 4
    },
    {
-    "network": "AS141342 FIBERISH (PVT) LTD",
+    "network": "AS4837 CHINA UNICOM China169 Backbone",
     "n": 2
    }
   ],
@@ -529,9 +529,9 @@
  {
   "id": "a555128e77",
   "addresses": 21,
-  "events": 52,
+  "events": 50,
   "agents": 5,
-  "first_seen": 1797324323.813256,
+  "first_seen": 1797356165.6511338,
   "last_seen": 1797833015.8456142,
   "tags": [
    "git-exposure"
@@ -588,12 +588,49 @@
   ]
  },
  {
+  "id": "1e26edd3fc",
+  "addresses": 20,
+  "events": 20,
+  "agents": 15,
+  "first_seen": 1797381996.2420733,
+  "last_seen": 1797910876.065056,
+  "tags": [
+   "admin-panel"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 5669,
+    "pattern": "GET /manager/html"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "US",
+    "n": 20
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS8075 Microsoft Corporation",
+    "n": 20
+   }
+  ],
+  "sample_addresses": [
+   "135.119.19.244",
+   "172.172.161.242",
+   "20.106.227.164",
+   "20.112.236.30",
+   "20.118.203.173"
+  ]
+ },
+ {
   "id": "0be9c0702e",
   "addresses": 20,
-  "events": 132,
-  "agents": 13,
+  "events": 147,
+  "agents": 14,
   "first_seen": 1797348152.367242,
-  "last_seen": 1797901480.0357306,
+  "last_seen": 1797924759.26786,
   "tags": [
    "admin-panel",
    "vpn-gateway"
@@ -644,10 +681,10 @@
  {
   "id": "7d8e266a42",
   "addresses": 17,
-  "events": 136,
+  "events": 138,
   "agents": 12,
   "first_seen": 1797374690.2088928,
-  "last_seen": 1797882977.2374125,
+  "last_seen": 1797907958.3298452,
   "tags": [
    "cve-2025-55182"
   ],
@@ -807,6 +844,51 @@
   ]
  },
  {
+  "id": "8814102408",
+  "addresses": 13,
+  "events": 14,
+  "agents": 8,
+  "first_seen": 1797367415.9362311,
+  "last_seen": 1797926406.6892862,
+  "tags": [
+   "iot-router"
+  ],
+  "cves": [],
+  "patterns": [
+   {
+    "id": 21342,
+    "pattern": "GET /hnap1"
+   }
+  ],
+  "countries": [
+   {
+    "cc": "DE",
+    "n": 10
+   },
+   {
+    "cc": "US",
+    "n": 3
+   }
+  ],
+  "networks": [
+   {
+    "network": "AS14061 DigitalOcean, LLC",
+    "n": 10
+   },
+   {
+    "network": "AS63949 Akamai Technologies, Inc.",
+    "n": 3
+   }
+  ],
+  "sample_addresses": [
+   "104.248.42.233",
+   "138.197.181.180",
+   "161.35.73.46",
+   "164.92.238.239",
+   "165.22.95.117"
+  ]
+ },
+ {
   "id": "f2720dd295",
   "addresses": 13,
   "events": 56,
@@ -866,10 +948,10 @@
  {
   "id": "f48fd17ecf",
   "addresses": 13,
-  "events": 17,
+  "events": 19,
   "agents": 6,
-  "first_seen": 1797389431.0669744,
-  "last_seen": 1797828346.1052673,
+  "first_seen": 1797479442.4779234,
+  "last_seen": 1797916659.915382,
   "tags": [
    "admin-panel",
    "telnet"
@@ -894,170 +976,75 @@
    }
   ],
   "sample_addresses": [
-   "35.206.171.199",
    "35.206.178.206",
    "35.206.183.112",
    "35.210.10.117",
+   "35.210.107.206",
    "35.210.115.3"
   ]
  },
  {
-  "id": "2ef6aa6617",
-  "addresses": 12,
-  "events": 121,
-  "agents": 17,
-  "first_seen": 1797346393.622558,
-  "last_seen": 1797898174.7057114,
-  "tags": [
-   "env-secrets"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 85,
-    "pattern": "GET /.env"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "HK",
-    "n": 2
-   },
-   {
-    "cc": "AD",
-    "n": 2
-   },
-   {
-    "cc": "US",
-    "n": 1
-   },
-   {
-    "cc": "UA",
-    "n": 1
-   },
-   {
-    "cc": "SC",
-    "n": 1
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS48090 TECHOFF SRV LIMITED",
-    "n": 2
-   },
-   {
-    "network": "AS60223 Netiface Limited",
-    "n": 1
-   },
-   {
-    "network": "AS48693 Rices Privately owned enterprise",
-    "n": 1
-   }
-  ],
-  "sample_addresses": [
-   "102.176.65.72",
-   "185.242.3.12",
-   "189.24.123.68",
-   "189.24.123.72",
-   "194.38.21.22"
-  ]
- },
- {
-  "id": "8814102408",
-  "addresses": 12,
-  "events": 13,
-  "agents": 8,
-  "first_seen": 1797367415.9362311,
-  "last_seen": 1797896689.0892136,
-  "tags": [
-   "iot-router"
-  ],
-  "cves": [],
-  "patterns": [
-   {
-    "id": 21342,
-    "pattern": "GET /hnap1"
-   }
-  ],
-  "countries": [
-   {
-    "cc": "DE",
-    "n": 9
-   },
-   {
-    "cc": "US",
-    "n": 3
-   }
-  ],
-  "networks": [
-   {
-    "network": "AS14061 DigitalOcean, LLC",
-    "n": 9
-   },
-   {
-    "network": "AS63949 Akamai Technologies, Inc.",
-    "n": 3
-   }
-  ],
-  "sample_addresses": [
-   "104.248.42.233",
-   "138.197.181.180",
-   "161.35.73.46",
-   "164.92.238.239",
-   "165.22.95.117"
-  ]
- },
- {
-  "id": "675d4c474c",
+  "id": "5730374d78",
   "addresses": 12,
   "events": 12,
-  "agents": 11,
-  "first_seen": 1797443764.5901823,
-  "last_seen": 1797785041.3993516,
+  "agents": 9,
+  "first_seen": 1797705045.332754,
+  "last_seen": 1797904821.7946155,
   "tags": [
-   "open-proxy-test"
+   "command-injection",
+   "cve-2016-20017"
   ],
-  "cves": [],
+  "cves": [
+   "CVE-2016-20017"
+  ],
   "patterns": [
    {
-    "id": 30605,
-    "pattern": "CONNECT /"
+    "id": 447278,
+    "pattern": "GET /login.cgi?cli= [url: cve-2016-20017, command-injection]"
    }
   ],
   "countries": [
    {
     "cc": "US",
-    "n": 6
+    "n": 3
+   },
+   {
+    "cc": "KR",
+    "n": 2
+   },
+   {
+    "cc": "BG",
+    "n": 2
    },
    {
     "cc": "SG",
-    "n": 2
-   },
-   {
-    "cc": "CA",
-    "n": 2
-   },
-   {
-    "cc": "IN",
     "n": 1
    },
    {
-    "cc": "DE",
+    "cc": "SE",
     "n": 1
    }
   ],
   "networks": [
    {
-    "network": "AS14061 DigitalOcean, LLC",
-    "n": 12
+    "network": "AS47849 Global Communication Net Plc",
+    "n": 2
+   },
+   {
+    "network": "AS4766 Korea Telecom",
+    "n": 2
+   },
+   {
+    "network": "AS852 TELUS Communications Inc.",
+    "n": 1
    }
   ],
   "sample_addresses": [
-   "138.197.168.137",
-   "143.198.139.35",
-   "157.230.141.117",
-   "157.230.250.128",
-   "159.89.161.243"
+   "107.202.192.14",
+   "119.203.42.19",
+   "121.142.129.193",
+   "173.183.205.82",
+   "190.196.89.226"
   ]
  }
 ]
