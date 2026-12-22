@@ -91,6 +91,9 @@ The honeypots never fetch these URLs or run the files.
 | `reports/latest.md` | rule-built 7-day situation report |
 | `stats.json` | counts and time of the last update |
 
+`spread` in the files under `intel/` says how widely something was seen: `one`, `several` or `many` honeypots. It replaces the
+number in `agents` since 23 December 2026.
+
 ## Caveats
 
 - Honeypots see untargeted, automated activity. A clean result here says nothing about targeted attacks.

@@ -362,19 +362,58 @@ out["rules/decoyra.rules"] = strip_generated(suricata).rstrip("\n") + "\n"
 
 # ----------------------------------------------------------------- context: CVEs, campaigns, ATT&CK
 
+# How many honeypots saw something is not published: the highest number is the size of the fleet. One word says how widely.
+def spread(n) -> str:
+    return "many" if isinstance(n, int) and n >= 5 else "several" if isinstance(n, int) and n >= 2 else "one"
+
+
+def without_counts(v):
+    """The same data with every "agents" number replaced by the word."""
+    if isinstance(v, list):
+        return [without_counts(x) for x in v]
+    if isinstance(v, dict):
+        return {("spread" if k == "agents" else k): (spread(x) if k == "agents" else without_counts(x)) for k, x in v.items()}
+    return v
+
+
+FLEET_NUMBER = re.compile(r"(?i)\b\d+(?: of \d+)? (?:agents?|honeypots?|decoys?|sensors?)\b")
+
+
+def report_without_counts(text: str) -> str:
+    """The report without the number of honeypots: sentences lose the phrase, tables the column "Agents". A line that
+    still names a number, or a table row that does not fit its head, is left out."""
+    out, drop, cells = [], None, 0
+    for line in text.splitlines():
+        if line.startswith("|"):
+            parts = re.split(r"(?<!\\)\|", line)[1:-1]
+            if drop is None:                                 # the head of a table
+                names = [p.strip() for p in parts]
+                drop, cells = {i for i, n in enumerate(names) if n in ("Agents", "Agent")}, len(parts)
+            if len(parts) != cells:
+                continue
+            line = "|" + "|".join(p for i, p in enumerate(parts) if i not in drop) + "|"
+        else:
+            drop = None
+            line = re.sub(r"(?i) · \d+ agents?\b", "", line)
+            line = re.sub(r"(?i) on \d+(?: of \d+)? agents?\b", "", line)
+            if FLEET_NUMBER.search(line):
+                continue
+        out.append(line)
+    return "\n".join(out)
+
 buf = io.StringIO()
 w = csv.writer(buf, lineterminator="\n")
-w.writerow(["cve", "name", "cvss", "cisa_kev", "ransomware", "events_7d", "agents", "first_seen_utc", "last_seen_utc", "days_after_disclosure"])
+w.writerow(["cve", "name", "cvss", "cisa_kev", "ransomware", "events_7d", "spread", "first_seen_utc", "last_seen_utc", "days_after_disclosure"])
 for e in exploits:
     kev = e.get("kev") or {}
     w.writerow([e.get("cve"), e.get("name"), e.get("cvss"), "yes" if kev else "no", "yes" if kev.get("ransomware") else "no",
-                e.get("events"), e.get("agents"), iso(e["first_seen"]) if e.get("first_seen") else "",
+                e.get("events"), spread(e.get("agents")), iso(e["first_seen"]) if e.get("first_seen") else "",
                 iso(e["last_seen"]) if e.get("last_seen") else "", e.get("days_after_disclosure")])
 out["intel/cves.csv"] = buf.getvalue()
-out["intel/cves.json"] = json.dumps(exploits, indent=1) + "\n"
-out["intel/campaigns.json"] = json.dumps(campaigns, indent=1) + "\n"
-out["intel/attack.json"] = json.dumps(attack, indent=1) + "\n"
-out["intel/playbooks.json"] = json.dumps(playbooks, indent=1) + "\n"
+out["intel/cves.json"] = json.dumps(without_counts(exploits), indent=1) + "\n"
+out["intel/campaigns.json"] = json.dumps(without_counts(campaigns), indent=1) + "\n"
+out["intel/attack.json"] = json.dumps(without_counts(attack), indent=1) + "\n"
+out["intel/playbooks.json"] = json.dumps(without_counts(playbooks), indent=1) + "\n"
 
 
 # What stands out right now, for the situation light on decoyra.net: the load on the whole fleet as a multiple of its usual
@@ -406,10 +445,13 @@ for line in "".join(kept).splitlines():
     if any(re.search(r"(?i)\b" + re.escape(p) + r"\b", line) for p in places):
         continue
     lines.append(re.sub(r"(?i)\s*·?\s*generated \d{4}-\d\d-\d\d \d\d:\d\d UTC", "", line))
-out["reports/latest.md"] = "\n".join(lines).rstrip() + "\n"
+out["reports/latest.md"] = report_without_counts("\n".join(lines)).rstrip() + "\n"
 
 # ----------------------------------------------------------------- write if changed
 
+counts = [p for p, c in out.items() if p.startswith(("intel/", "reports/")) and ('"agents":' in c or re.search(r"(?i)\b\d+ of \d+ agents", c))]
+if counts:
+    die("output would contain the number of honeypots: " + ", ".join(counts))
 leaks = [p for p, c in out.items() if DOMAIN.lower() in c.lower()]
 if leaks:
     die("output would contain the central's host name: " + ", ".join(leaks))
