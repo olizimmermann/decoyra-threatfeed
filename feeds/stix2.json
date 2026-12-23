@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--71af2597-b0b5-500d-ac83-bddf9eb8d4fd",
+ "id": "bundle--d738eb93-7e4c-5edd-99e5-dabf960dbee5",
  "objects": [
   {
    "type": "identity",
@@ -11,6 +11,329 @@
    "name": "Decoyra honeypot fleet",
    "identity_class": "system",
    "contact_information": "https://decoyra.net"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6e493b68-0eca-521c-9f49-aeb9bc6021fd",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T02:11:06.000Z",
+   "modified": "2026-12-23T02:11:06.000Z",
+   "name": "Blocked address (intruder)",
+   "description": "score 125",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '185.129.61.2']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T02:11:06.000Z",
+   "valid_until": "2026-12-24T02:11:06.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--59bf0407-a189-58c3-ad58-753ebe8b1fd9",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T02:05:54.000Z",
+   "modified": "2026-12-23T02:05:54.000Z",
+   "name": "Blocked address (scanner)",
+   "description": "score 110",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '138.197.177.76']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T02:05:54.000Z",
+   "valid_until": "2026-12-24T02:05:54.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d8622c3e-f581-56c0-ad01-5463a5ef4601",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:59:43.000Z",
+   "modified": "2026-12-23T01:59:43.000Z",
+   "name": "Blocked address (intruder)",
+   "description": "score 105",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '109.143.18.65']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:59:43.000Z",
+   "valid_until": "2026-12-24T01:59:43.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--102f5cff-da70-5547-b59d-12b4524994b0",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:55:28.000Z",
+   "modified": "2026-12-23T01:55:28.000Z",
+   "name": "Blocked address (intruder)",
+   "description": "score 101",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '50.6.198.171']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:55:28.000Z",
+   "valid_until": "2026-12-27T01:55:28.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--10e539c4-9c51-554a-8fe3-3a2a0cff8c13",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:54:44.000Z",
+   "modified": "2026-12-23T01:54:44.000Z",
+   "name": "Blocked address (crawler)",
+   "description": "score 127",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '20.124.118.71']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:54:44.000Z",
+   "valid_until": "2026-12-25T01:54:44.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--eadd83f6-dfd3-5f5b-8c64-6c5371657ee0",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:32:57.000Z",
+   "modified": "2026-12-23T01:32:57.000Z",
+   "name": "Blocked address (exploiter)",
+   "description": "signal exploit.sig",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '185.177.72.66']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:32:57.000Z",
+   "valid_until": "2027-01-22T01:32:57.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ac90150c-9567-590b-85ab-a94a33d0ec9e",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:31:23.000Z",
+   "modified": "2026-12-23T01:31:23.000Z",
+   "name": "Blocked address (exploiter)",
+   "description": "signal exploit.sig",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '107.202.192.14']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:31:23.000Z",
+   "valid_until": "2026-12-25T01:31:23.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ce03bcaa-0d81-58fb-b565-329b3efccef1",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:28:56.000Z",
+   "modified": "2026-12-23T01:28:56.000Z",
+   "name": "Blocked address (intruder)",
+   "description": "score 101",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '102.88.137.145']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:28:56.000Z",
+   "valid_until": "2026-12-27T01:28:56.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--37ab8317-b431-5b8b-9922-e375629af00c",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:26:27.000Z",
+   "modified": "2026-12-23T01:26:27.000Z",
+   "name": "Blocked address (bruteforcer)",
+   "description": "score 105",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '117.178.207.231']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:26:27.000Z",
+   "valid_until": "2026-12-24T01:26:27.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--64a0675b-68dd-53b2-8eba-32a220e4731d",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T01:23:37.000Z",
+   "modified": "2026-12-23T01:23:37.000Z",
+   "name": "Blocked address (bruteforcer)",
+   "description": "score 101",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '172.104.241.92']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T01:23:37.000Z",
+   "valid_until": "2026-12-25T01:23:37.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--488ba0ec-60c7-5daf-bd25-8fc751c18c48",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T00:58:36.000Z",
+   "modified": "2026-12-23T00:58:36.000Z",
+   "name": "Blocked address (bruteforcer)",
+   "description": "score 105",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '110.136.222.248']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:58:36.000Z",
+   "valid_until": "2026-12-24T00:58:36.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f13b7f91-e2c2-5b83-902c-417294b9c0ea",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T00:51:27.000Z",
+   "modified": "2026-12-23T00:51:27.000Z",
+   "name": "Blocked address (crawler)",
+   "description": "score 110",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '198.23.210.152']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:51:27.000Z",
+   "valid_until": "2026-12-24T00:51:27.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e2cdd0c8-d7f9-516c-9bf6-85f2d85ab38f",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T00:34:30.000Z",
+   "modified": "2026-12-23T00:34:30.000Z",
+   "name": "Blocked address (intruder)",
+   "description": "score 100",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '2.57.122.166']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:34:30.000Z",
+   "valid_until": "2027-01-08T00:34:30.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--baf842d0-50f7-5ad9-967d-974ce60876b8",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T00:31:55.000Z",
+   "modified": "2026-12-23T00:31:55.000Z",
+   "name": "Blocked address (scanner)",
+   "description": "score 100",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '124.107.253.39']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:31:55.000Z",
+   "valid_until": "2026-12-24T00:31:55.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dec8b4de-b384-5bde-bab5-bfce6fdfbdf2",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T00:16:19.000Z",
+   "modified": "2026-12-23T00:16:19.000Z",
+   "name": "Blocked address (scanner)",
+   "description": "score 102",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '157.230.120.214']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:16:19.000Z",
+   "valid_until": "2026-12-24T00:16:19.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9335762d-3918-56dd-8741-eccc6dd26fed",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-23T00:00:16.000Z",
+   "modified": "2026-12-23T00:00:16.000Z",
+   "name": "Blocked address (bruteforcer)",
+   "description": "score 105",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '1.179.240.183']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-23T00:00:16.000Z",
+   "valid_until": "2026-12-24T00:00:16.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--227a9181-3551-592b-b1b3-114bc3e12d2f",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-22T23:53:50.000Z",
+   "modified": "2026-12-22T23:53:50.000Z",
+   "name": "Blocked address (scanner)",
+   "description": "score 101",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '165.154.172.37']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T23:53:50.000Z",
+   "valid_until": "2026-12-24T23:53:50.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5b280025-1ebd-5cd2-8417-cf114184fbdd",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-22T23:37:14.000Z",
+   "modified": "2026-12-22T23:37:14.000Z",
+   "name": "Blocked address (exploiter)",
+   "description": "signal exploit.sig",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '131.221.250.16']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T23:37:14.000Z",
+   "valid_until": "2026-12-23T23:37:14.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c77b1472-96c4-55cf-85f4-5ff58c665724",
+   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
+   "created": "2026-12-22T23:31:40.000Z",
+   "modified": "2026-12-22T23:31:40.000Z",
+   "name": "Blocked address (exploiter)",
+   "description": "signal exploit.sig",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '27.43.206.223']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T23:31:40.000Z",
+   "valid_until": "2026-12-23T23:31:40.000Z"
   },
   {
    "type": "indicator",
@@ -189,7 +512,7 @@
    "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
    "created": "2026-12-22T22:40:29.000Z",
    "modified": "2026-12-22T22:40:29.000Z",
-   "name": "Blocked address (bruteforcer)",
+   "name": "Blocked address (intruder)",
    "description": "score 114",
    "indicator_types": [
     "malicious-activity"
@@ -3755,23 +4078,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--c62fa356-dda3-5a09-aa81-462bf39ec532",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T02:32:47.000Z",
-   "modified": "2026-12-22T02:32:47.000Z",
-   "name": "Blocked address (exploiter)",
-   "description": "signal exploit.sig",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '185.119.119.232']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T02:32:47.000Z",
-   "valid_until": "2026-12-23T02:32:47.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--12f09dbf-c84b-571c-89a7-8daaaac9914d",
    "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
    "created": "2026-12-22T02:32:11.000Z",
@@ -3802,176 +4108,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-22T02:12:59.000Z",
    "valid_until": "2026-12-24T02:12:59.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--4ea02eae-cfd0-54c7-b170-de23832e1ff3",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T02:12:43.000Z",
-   "modified": "2026-12-22T02:12:43.000Z",
-   "name": "Blocked address (scanner)",
-   "description": "score 105",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '77.67.26.139']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T02:12:43.000Z",
-   "valid_until": "2026-12-23T02:12:43.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--4ae5964e-0848-5235-ad33-7abbdf17cddb",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T02:03:41.000Z",
-   "modified": "2026-12-22T02:03:41.000Z",
-   "name": "Blocked address (intruder)",
-   "description": "score 105",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '83.168.107.204']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T02:03:41.000Z",
-   "valid_until": "2026-12-23T02:03:41.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--10c2a306-3060-5591-a602-35d9817494ac",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T02:02:44.000Z",
-   "modified": "2026-12-22T02:02:44.000Z",
-   "name": "Blocked address (intruder)",
-   "description": "score 125",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '79.122.52.44']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T02:02:44.000Z",
-   "valid_until": "2026-12-23T02:02:44.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0dfcf949-1be1-54bc-a9a0-2b39114e1e9b",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T02:00:23.000Z",
-   "modified": "2026-12-22T02:00:23.000Z",
-   "name": "Blocked address (exploiter)",
-   "description": "signal exploit.sig",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '121.142.129.193']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T02:00:23.000Z",
-   "valid_until": "2026-12-23T02:00:23.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--f44b037a-8cbe-5d24-b356-80fefefa2f53",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:55:07.000Z",
-   "modified": "2026-12-22T01:55:07.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 109",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '45.55.60.49']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:55:07.000Z",
-   "valid_until": "2026-12-23T01:55:07.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--00246331-4436-5518-802b-9d1d88511f9d",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:51:15.000Z",
-   "modified": "2026-12-22T01:51:15.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 105",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '45.163.19.158']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:51:15.000Z",
-   "valid_until": "2026-12-23T01:51:15.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e76dff94-7d0d-5704-b7e0-37f04a9d3280",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:47:30.000Z",
-   "modified": "2026-12-22T01:47:30.000Z",
-   "name": "Blocked address (intruder)",
-   "description": "score 125",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '24.107.251.96']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:47:30.000Z",
-   "valid_until": "2026-12-23T01:47:30.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--54e580bf-bf64-50bb-9bf1-2fbd3716d149",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:46:24.000Z",
-   "modified": "2026-12-22T01:46:24.000Z",
-   "name": "Blocked address (scanner)",
-   "description": "score 102",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '207.154.243.62']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:46:24.000Z",
-   "valid_until": "2026-12-23T01:46:24.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--69f854af-b928-517e-9af7-e9482429f15b",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:46:13.000Z",
-   "modified": "2026-12-22T01:46:13.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 110",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '68.183.179.174']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:46:13.000Z",
-   "valid_until": "2026-12-23T01:46:13.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--db7efb7c-5c2c-5660-ac99-06d06c6816a9",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:42:03.000Z",
-   "modified": "2026-12-22T01:42:03.000Z",
-   "name": "Blocked address (intruder)",
-   "description": "score 135",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '185.129.61.1']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:42:03.000Z",
-   "valid_until": "2026-12-23T01:42:03.000Z"
   },
   {
    "type": "indicator",
@@ -4027,23 +4163,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--74a0824b-30fb-51b5-ab7f-e9fab63d31da",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:28:32.000Z",
-   "modified": "2026-12-22T01:28:32.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 105",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '89.39.66.232']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:28:32.000Z",
-   "valid_until": "2026-12-23T01:28:32.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--3ba67a16-d440-5380-89b2-669ddbbab069",
    "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
    "created": "2026-12-22T01:24:52.000Z",
@@ -4061,176 +4180,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--74086f8e-6b5b-50a6-b931-7210172cec43",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:24:44.000Z",
-   "modified": "2026-12-22T01:24:44.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '34.34.226.151']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:24:44.000Z",
-   "valid_until": "2026-12-23T01:24:44.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--075a4263-548f-5964-9bc6-41e4cb7d8b77",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:19:42.000Z",
-   "modified": "2026-12-22T01:19:42.000Z",
-   "name": "Blocked address (exploiter)",
-   "description": "signal exploit.sig",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '72.255.19.181']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:19:42.000Z",
-   "valid_until": "2026-12-23T01:19:42.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e51eca18-2cc3-5e14-9519-610378db32ce",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:14:46.000Z",
-   "modified": "2026-12-22T01:14:46.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '34.96.40.179']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:14:46.000Z",
-   "valid_until": "2026-12-23T01:14:46.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--ccf2ed91-b37e-5e07-843a-d7b2537cbced",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:13:02.000Z",
-   "modified": "2026-12-22T01:13:02.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '34.34.226.206']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:13:02.000Z",
-   "valid_until": "2026-12-23T01:13:02.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--a3f70613-c72f-57be-9120-9195dafafa6f",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:09:05.000Z",
-   "modified": "2026-12-22T01:09:05.000Z",
-   "name": "Blocked address (exploiter)",
-   "description": "signal exploit.sig",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '118.175.205.196']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:09:05.000Z",
-   "valid_until": "2026-12-23T01:09:05.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--9c36dda2-c74d-5a14-b2d8-b70cc8957b1b",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:08:43.000Z",
-   "modified": "2026-12-22T01:08:43.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '34.96.48.139']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:08:43.000Z",
-   "valid_until": "2026-12-23T01:08:43.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--d0d47afc-15b9-5c51-8587-b46cd2c563e0",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:07:29.000Z",
-   "modified": "2026-12-22T01:07:29.000Z",
-   "name": "Blocked address (scanner)",
-   "description": "score 101",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '157.230.83.197']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:07:29.000Z",
-   "valid_until": "2026-12-23T01:07:29.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--4b37d0b1-ea76-55ea-aa3f-8b7ef985691a",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T01:02:50.000Z",
-   "modified": "2026-12-22T01:02:50.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '34.34.254.69']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T01:02:50.000Z",
-   "valid_until": "2026-12-23T01:02:50.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--d621c175-7ba4-5a0b-8162-2d4dd5bfcb49",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:54:21.000Z",
-   "modified": "2026-12-22T00:54:21.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 105",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '90.174.168.213']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:54:21.000Z",
-   "valid_until": "2026-12-23T00:54:21.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--84bd550a-38ff-57e2-8fe4-e1ba8f4210e1",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:53:22.000Z",
-   "modified": "2026-12-22T00:53:22.000Z",
-   "name": "Blocked address (exploiter)",
-   "description": "signal exploit.sig",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '119.73.8.22']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:53:22.000Z",
-   "valid_until": "2026-12-23T00:53:22.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--7ee0dcfe-c10b-57fe-9442-e5f07edf7c40",
    "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
    "created": "2026-12-22T00:51:49.000Z",
@@ -4244,210 +4193,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-22T00:51:49.000Z",
    "valid_until": "2026-12-24T00:51:49.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--46c39286-bf44-5245-aeb0-2476ab8184f8",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:19:50.000Z",
-   "modified": "2026-12-22T00:19:50.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '50.6.171.219']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:19:50.000Z",
-   "valid_until": "2026-12-23T00:19:50.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--d5262b2d-732c-5f59-a96a-ed380c80bae1",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:18:44.000Z",
-   "modified": "2026-12-22T00:18:44.000Z",
-   "name": "Blocked address (scanner)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '187.204.5.246']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:18:44.000Z",
-   "valid_until": "2026-12-23T00:18:44.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--cfa6add7-f646-59e4-a5b0-dd9dc83e420d",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:15:54.000Z",
-   "modified": "2026-12-22T00:15:54.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '120.77.17.182']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:15:54.000Z",
-   "valid_until": "2026-12-23T00:15:54.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--db4e5954-51fc-594c-8f31-037dd0bcde47",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:09:20.000Z",
-   "modified": "2026-12-22T00:09:20.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 107",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '20.168.131.241']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:09:20.000Z",
-   "valid_until": "2026-12-23T00:09:20.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--eff180c4-c7cd-535e-b926-91059575e257",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:09:16.000Z",
-   "modified": "2026-12-22T00:09:16.000Z",
-   "name": "Blocked address (crawler)",
-   "description": "score 108",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '172.204.18.99']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:09:16.000Z",
-   "valid_until": "2026-12-23T00:09:16.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--d1921fce-7924-5211-8cbc-a4efff67e9c0",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-22T00:07:02.000Z",
-   "modified": "2026-12-22T00:07:02.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '193.32.162.205']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-22T00:07:02.000Z",
-   "valid_until": "2026-12-23T00:07:02.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--0b1bdf13-2c21-573a-8742-a02f2750f703",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:59:25.000Z",
-   "modified": "2026-12-21T23:59:25.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 105",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '113.171.153.169']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:59:25.000Z",
-   "valid_until": "2026-12-22T23:59:25.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--b8451ba7-ce1b-5e77-9636-ba757d571121",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:48:01.000Z",
-   "modified": "2026-12-21T23:48:01.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '191.23.41.239']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:48:01.000Z",
-   "valid_until": "2026-12-22T23:48:01.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--8b47a1f7-0590-506b-9c60-fa9cb4781d99",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:45:32.000Z",
-   "modified": "2026-12-21T23:45:32.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '173.212.216.242']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:45:32.000Z",
-   "valid_until": "2026-12-22T23:45:32.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--08370050-1ef0-5108-a408-e71b59f8a44f",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:39:05.000Z",
-   "modified": "2026-12-21T23:39:05.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '125.209.77.53']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:39:05.000Z",
-   "valid_until": "2026-12-22T23:39:05.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--04980c81-a6c3-5f8d-bb2d-e530d4f0d129",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:35:17.000Z",
-   "modified": "2026-12-21T23:35:17.000Z",
-   "name": "Blocked address (intruder)",
-   "description": "score 125",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '185.225.69.222']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:35:17.000Z",
-   "valid_until": "2026-12-22T23:35:17.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--191a2cf2-37dc-57ae-8a13-62feda69d494",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T23:34:04.000Z",
-   "modified": "2026-12-21T23:34:04.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 115",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '189.178.87.65']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T23:34:04.000Z",
-   "valid_until": "2026-12-22T23:34:04.000Z"
   },
   {
    "type": "indicator",
@@ -6169,23 +5914,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--fa623e9d-7940-581e-b1cf-7a77f4c530f6",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T01:49:27.000Z",
-   "modified": "2026-12-21T01:49:27.000Z",
-   "name": "Blocked address (intruder)",
-   "description": "score 158",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '146.190.84.242']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T01:49:27.000Z",
-   "valid_until": "2026-12-23T01:49:27.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--f7aa4de9-2c5e-5d87-b605-c49e9b00aa96",
    "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
    "created": "2026-12-21T01:43:09.000Z",
@@ -6271,23 +5999,6 @@
   {
    "type": "indicator",
    "spec_version": "2.1",
-   "id": "indicator--bc20cc22-d563-5d68-9f52-3bfd1001f14c",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-21T00:23:59.000Z",
-   "modified": "2026-12-21T00:23:59.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '185.242.3.64']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-21T00:23:59.000Z",
-   "valid_until": "2026-12-23T00:23:59.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
    "id": "indicator--5b48d892-c8d7-52a0-b8b6-4fda7e7ebf94",
    "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
    "created": "2026-12-20T23:40:19.000Z",
@@ -6301,23 +6012,6 @@
    "pattern_type": "stix",
    "valid_from": "2026-12-20T23:40:19.000Z",
    "valid_until": "2027-01-05T23:40:19.000Z"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--dc919818-c5cb-5e4d-88ae-3fc90edce7b4",
-   "created_by_ref": "identity--e7a12b1b-dc4f-5474-996c-50097d238ceb",
-   "created": "2026-12-20T23:28:41.000Z",
-   "modified": "2026-12-20T23:28:41.000Z",
-   "name": "Blocked address (bruteforcer)",
-   "description": "score 100",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "pattern": "[ipv4-addr:value = '45.135.163.69']",
-   "pattern_type": "stix",
-   "valid_from": "2026-12-20T23:28:41.000Z",
-   "valid_until": "2026-12-22T23:28:41.000Z"
   },
   {
    "type": "indicator",

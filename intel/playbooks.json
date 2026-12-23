@@ -7,11 +7,11 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon",
-  "sessions": 5473,
+  "sessions": 5650,
   "spread": "many",
   "sources": 155,
   "first_seen": 1794587120.3943331,
-  "last_seen": 1797981271.3738592,
+  "last_seen": 1797989606.2023253,
   "tags": []
  },
  {
@@ -26,11 +26,11 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > miner > cron-persistence > cleanup > upload",
-  "sessions": 1185,
+  "sessions": 1218,
   "spread": "many",
   "sources": 154,
   "first_seen": 1794587120.9928033,
-  "last_seen": 1797981235.2952042,
+  "last_seen": 1797992034.2590704,
   "tags": []
  },
  {
@@ -40,26 +40,26 @@
    "cleanup"
   ],
   "pattern": "shell-recon > cleanup",
-  "sessions": 98,
+  "sessions": 100,
   "spread": "many",
-  "sources": 111,
+  "sources": 112,
   "first_seen": 1794749835.0565763,
-  "last_seen": 1797980058.2236245,
+  "last_seen": 1797991168.9191918,
   "tags": []
  },
  {
-  "id": 241549,
+  "id": 24743,
   "stages": [
    "shell-recon",
-   "account-change",
-   "cleanup"
+   "shell-download",
+   "upload"
   ],
-  "pattern": "shell-recon > account-change > cleanup",
+  "pattern": "shell-recon > shell-download > upload",
   "sessions": 44,
   "spread": "many",
-  "sources": 40,
-  "first_seen": 1796033027.6915612,
-  "last_seen": 1797968362.1677449,
+  "sources": 2,
+  "first_seen": 1794668563.625231,
+  "last_seen": 1797991770.6455564,
   "tags": []
  },
  {
@@ -92,18 +92,18 @@
   "tags": []
  },
  {
-  "id": 24743,
+  "id": 241549,
   "stages": [
    "shell-recon",
-   "shell-download",
-   "upload"
+   "account-change",
+   "cleanup"
   ],
-  "pattern": "shell-recon > shell-download > upload",
-  "sessions": 42,
+  "pattern": "shell-recon > account-change > cleanup",
+  "sessions": 41,
   "spread": "many",
-  "sources": 2,
-  "first_seen": 1794668563.625231,
-  "last_seen": 1797974827.347042,
+  "sources": 40,
+  "first_seen": 1796033027.6915612,
+  "last_seen": 1797968362.1677449,
   "tags": []
  },
  {
@@ -130,7 +130,7 @@
    "upload"
   ],
   "pattern": "ssh-key-persistence > upload",
-  "sessions": 8,
+  "sessions": 7,
   "spread": "one",
   "sources": 81,
   "first_seen": 1794595721.2530074,
