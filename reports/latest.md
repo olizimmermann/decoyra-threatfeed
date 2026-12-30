@@ -1,80 +1,80 @@
 # Threat situation report
-Period: last 7 days (2026-12-23 07:59 UTC to 2026-12-30 07:59 UTC)
+Period: last 7 days (2026-12-23 16:15 UTC to 2026-12-30 16:15 UTC)
 ## Key findings
-- **High confidence.** Activity against vpn-gateway is about 18 times its usual level. _(118140 events)_
-- **Medium confidence.** Activity against my-kubernetes-ingress-nginx-admission-contr is new: nothing comparable in the earlier periods. _(11 events)_
+- **High confidence.** Activity against vpn-gateway is about 16 times its usual level. _(116403 events)_
+- **Medium confidence.** Activity against my-kubernetes-ingress-nginx-admission-contr is about 4 times its usual level. _(10 events)_
 - **Medium confidence.** Activity against my-geovision-eol-devices-datesetting-cgi-co is new: nothing comparable in the earlier periods. _(9 events)_
-- **High confidence.** CVE-2017-9841 (PHPUnit eval-stdin remote code execution) is being attempted, a vulnerability CISA lists as exploited in the wild. _(502 attempts; first seen by the fleet 47 days ago)_
-- **High confidence.** CVE-2026-142748 (Microsoft .NET Framework Remote Code Execution (NemesIIS, IIS ASP\[.]NET)) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(402 attempts; first seen by the fleet 21 days ago)_
-- **High confidence.** CVE-2025-55182 (React Server Components remote code execution (React2Shell)) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(392 attempts; first seen by the fleet 39 days ago)_
-- **High confidence.** CVE-2021-44228 (Log4Shell) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(297 attempts; first seen by the fleet 46 days ago)_
+- **High confidence.** CVE-2026-142748 (Microsoft .NET Framework Remote Code Execution (NemesIIS, IIS ASP\[.]NET)) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(528 attempts; first seen by the fleet 21 days ago)_
+- **High confidence.** CVE-2017-9841 (PHPUnit eval-stdin remote code execution) is being attempted, a vulnerability CISA lists as exploited in the wild. _(462 attempts; first seen by the fleet 47 days ago)_
+- **High confidence.** CVE-2025-55182 (React Server Components remote code execution (React2Shell)) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(384 attempts; first seen by the fleet 39 days ago)_
+- **High confidence.** CVE-2021-44228 (Log4Shell) is being attempted, a vulnerability CISA lists as exploited in the wild and used by ransomware groups. _(277 attempts; first seen by the fleet 46 days ago)_
 - **Medium confidence.** 10 request patterns were seen for the first time; the most frequent is “shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download”. _(328 events from 7 addresses)_
-- **High confidence.** The largest campaign uses 144 addresses with the same technique set (llm-endpoint). _(927 events)_
+- **High confidence.** The largest campaign uses 144 addresses with the same technique set (llm-endpoint). _(1121 events)_
 - **High confidence.** 1 addresses were confirmed as language-model agents by bait that only such an agent follows. _(each address obeyed a hidden instruction issued to that address only)_
 
 ## Numbers
 | Events | Attacking addresses | High severity | Blocked now | Language-model agents | New patterns |
 |---|---|---|---|---|---|
-| 2781061 | 27723 | 10836 | 951 | 1 | 10 |
+| 2655455 | 27793 | 10591 | 958 | 1 | 10 |
 
 ## Known exploits
 | CVE | Name | CVSS | CISA | Events |
 |---|---|---|---|---|
-| CVE-2017-9841 | PHPUnit eval-stdin remote code execution | `9.8 ` | exploited | 502 |
-| CVE-2026-142748 | `Microsoft .NET Framework Remote Code Execution (NemesIIS, IIS ASP.NET) ` | `n/a ` | exploited, ransomware | 402 |
-| CVE-2025-55182 | React Server Components remote code execution (React2Shell) | `n/a ` | exploited, ransomware | 392 |
-| CVE-2021-44228 | Log4Shell | `10.0 ` | exploited, ransomware | 297 |
-| CVE-2026-96652 | `Plex Media Server SSRF via /player/timeline protocol parameter ` | `n/a ` | exploited | 191 |
-| CVE-2021-41773 | Apache httpd path traversal | `7.5 ` | exploited, ransomware | 127 |
+| CVE-2026-142748 | `Microsoft .NET Framework Remote Code Execution (NemesIIS, IIS ASP.NET) ` | `n/a ` | exploited, ransomware | 528 |
+| CVE-2017-9841 | PHPUnit eval-stdin remote code execution | `9.8 ` | exploited | 462 |
+| CVE-2025-55182 | React Server Components remote code execution (React2Shell) | `n/a ` | exploited, ransomware | 384 |
+| CVE-2021-44228 | Log4Shell | `10.0 ` | exploited, ransomware | 277 |
+| CVE-2026-96652 | `Plex Media Server SSRF via /player/timeline protocol parameter ` | `n/a ` | exploited | 144 |
+| CVE-2021-41773 | Apache httpd path traversal | `7.5 ` | exploited, ransomware | 123 |
+| CVE-2020-11547 | PRTG Network Monitor information disclosure | `n/a ` | - | 92 |
 | CVE-2025-31324 | SAP NetWeaver Visual Composer file upload | `10.0 ` | exploited, ransomware | 90 |
-| CVE-2020-11547 | PRTG Network Monitor information disclosure | `n/a ` | - | 89 |
-| CVE-2018-10561 | GPON router authentication bypass | `9.8 ` | exploited | 74 |
+| CVE-2018-10561 | GPON router authentication bypass | `9.8 ` | exploited | 73 |
 | CVE-2016-20016 | `MVPower DVR TV-7104HE unauthenticated command execution via /shell ` | `n/a ` | - | 60 |
 
 ## Technologies under attack
 | Technology | Events | Change |
 |---|---|---|
-| credential-attack | 272948 | `1.78x ` |
-| ssh | 198885 | `1.39x ` |
-| vpn-gateway | 118140 | `18.42x ` |
-| telnet | 31449 | `0.79x ` |
-| rdp | 27958 | `0.77x ` |
-| ssh-shell | 24656 | `0.53x ` |
-| smb | 21461 | `0.43x ` |
-| ssh-login | 17340 | `0.56x ` |
-| shell-recon | 13367 | `0.66x ` |
-| redis | 12513 | `0.67x ` |
-| mysql | 10952 | `0.92x ` |
-| postgres | 10083 | `0.86x ` |
+| credential-attack | 266029 | `1.72x ` |
+| ssh | 194042 | `1.35x ` |
+| vpn-gateway | 116403 | `15.54x ` |
+| telnet | 31707 | `0.8x ` |
+| rdp | 27339 | `0.76x ` |
+| ssh-shell | 24626 | `0.54x ` |
+| smb | 21352 | `0.43x ` |
+| ssh-login | 17254 | `0.56x ` |
+| shell-recon | 13087 | `0.65x ` |
+| redis | 12670 | `0.68x ` |
+| mysql | 10853 | `0.91x ` |
+| postgres | 9914 | `0.85x ` |
 
 ## New request patterns
 | Pattern | Events | Addresses | Confidence |
 |---|---|---|---|
 | `shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download ` | 328 | 7 | medium |
+| `GET /actuator/gateway/routes ` | 155 | 149 | high |
+| `362da0157081f3dd1d4b3f86da5083ab SSH-2.0-OpenSSH_9.6 ` | 153 | 153 | high |
 | `GET /api/runtime-config.json?page= ` | 151 | 8 | medium |
-| `362da0157081f3dd1d4b3f86da5083ab SSH-2.0-OpenSSH_9.6 ` | 147 | 147 | high |
 | `GET /api/.git/config?page= ` | 140 | 7 | medium |
 | `GET /api/appsettings.json?page= ` | 138 | 7 | medium |
-| `GET /actuator/gateway/routes ` | 125 | 120 | high |
-| `{n}.253.144.10:443 ` | 84 | 84 | high |
+| `{n}.253.144.10:443 ` | 91 | 91 | high |
 | `{n}.251.209.228:443 ` | 81 | 81 | high |
 
 ## Campaigns
 | Techniques | Addresses | Events |
 |---|---|---|
-| llm-endpoint | 144 | 927 |
-| CVE-2025-31324 | 79 | 84 |
-| java-spring, llm-endpoint | 77 | 162 |
-| env-secrets | 71 | 94 |
-| java-spring | 69 | 72 |
+| llm-endpoint | 144 | 1121 |
+| CVE-2025-31324 | 80 | 85 |
+| java-spring, llm-endpoint | 78 | 164 |
+| env-secrets | 72 | 99 |
+| java-spring | 64 | 66 |
 
 ## Indicators (de-fanged, never fetch)
 | Indicator | Attacking addresses |
 |---|---|
-| a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2 | 606 |
+| a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2 | 608 |
 | `hxxp://www[.]virtualbox[.]org/ ` | 283 |
 | 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b | 228 |
-| `hxxps://modat[.]io/ ` | 175 |
+| `hxxps://modat[.]io/ ` | 178 |
 | e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769 | 162 |
 | f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d | 162 |
 | e150a1ec81e8e93e1eae2c3a77e66ec6dbd6a3b460f89c1d08aecf422ee401a0 | 155 |
@@ -90,42 +90,42 @@ Period: last 7 days (2026-12-23 07:59 UTC to 2026-12-30 07:59 UTC)
 ## ATT&CK techniques
 | Tactic | Technique | Name | Events | Confidence |
 |---|---|---|---|---|
-| Reconnaissance | `T1595.001 ` | Scanning IP Blocks | 215513 | high |
-| Reconnaissance | `T1595.002 ` | Vulnerability Scanning | 116234 | high |
-| Reconnaissance | `T1595.003 ` | Wordlist Scanning | 8777 | high |
-| Reconnaissance | T1594 | Search Victim-Owned Websites | 3375 | high |
-| Initial Access | T1133 | External Remote Services | 154493 | high |
-| Initial Access | T1078 | Valid Accounts | 17340 | high |
-| Initial Access | T1190 | Exploit Public-Facing Application | 2567 | high |
-| Execution | `T1059.004 ` | Unix Shell | 25168 | high |
-| Persistence | `T1053.003 ` | Cron | 2167 | high |
-| Persistence | T1098 | Account Manipulation | 152 | high |
-| Persistence | `T1098.004 ` | SSH Authorized Keys | 133 | high |
+| Reconnaissance | `T1595.001 ` | Scanning IP Blocks | 213530 | high |
+| Reconnaissance | `T1595.002 ` | Vulnerability Scanning | 113875 | high |
+| Reconnaissance | `T1595.003 ` | Wordlist Scanning | 8657 | high |
+| Reconnaissance | T1594 | Search Victim-Owned Websites | 3398 | high |
+| Initial Access | T1133 | External Remote Services | 150430 | high |
+| Initial Access | T1078 | Valid Accounts | 17254 | high |
+| Initial Access | T1190 | Exploit Public-Facing Application | 2571 | high |
+| Execution | `T1059.004 ` | Unix Shell | 25129 | high |
+| Persistence | `T1053.003 ` | Cron | 2030 | high |
+| Persistence | T1098 | Account Manipulation | 153 | high |
+| Persistence | `T1098.004 ` | SSH Authorized Keys | 141 | high |
 | Persistence | `T1543.002 ` | Systemd Service | 2 | low |
-| Stealth | `T1070.004 ` | File Deletion | 2796 | high |
-| Stealth | `T1070.003 ` | Clear Command History | 127 | high |
-| Defense Impairment | `T1222.002 ` | Linux and Mac Permissions | 165 | high |
-| Credential Access | `T1110.001 ` | Password Guessing | 272949 | high |
-| Credential Access | `T1552.001 ` | Credentials In Files | 3960 | high |
-| Discovery | T1082 | System Information Discovery | 15260 | high |
-| Discovery | T1083 | File and Directory Discovery | 2494 | high |
-| Discovery | T1057 | Process Discovery | 2407 | high |
-| Discovery | T1016 | System Network Configuration Discovery | 124 | high |
-| Discovery | T1033 | `System Owner/User Discovery ` | 124 | high |
-| Command and Control | T1090 | Proxy | 6144 | high |
-| Command and Control | T1105 | Ingress Tool Transfer | 5897 | high |
-| Impact | `T1496.001 ` | Compute Hijacking | 2126 | high |
+| Stealth | `T1070.004 ` | File Deletion | 2662 | high |
+| Stealth | `T1070.003 ` | Clear Command History | 135 | high |
+| Defense Impairment | `T1222.002 ` | Linux and Mac Permissions | 177 | high |
+| Credential Access | `T1110.001 ` | Password Guessing | 266032 | high |
+| Credential Access | `T1552.001 ` | Credentials In Files | 3975 | high |
+| Discovery | T1082 | System Information Discovery | 15140 | high |
+| Discovery | T1083 | File and Directory Discovery | 2830 | high |
+| Discovery | T1057 | Process Discovery | 2264 | high |
+| Discovery | T1016 | System Network Configuration Discovery | 128 | high |
+| Discovery | T1033 | `System Owner/User Discovery ` | 123 | high |
+| Command and Control | T1090 | Proxy | 6053 | high |
+| Command and Control | T1105 | Ingress Tool Transfer | 5440 | high |
+| Impact | `T1496.001 ` | Compute Hijacking | 1988 | high |
 
 ## Recommendations
-- Patch or take offline anything affected by CVE-2017-9841 (PHPUnit eval-stdin remote code execution). _502 attempts in this period, listed by CISA as exploited in the wild._
-- Patch or take offline anything affected by CVE-2026-142748 (Microsoft .NET Framework Remote Code Execution (NemesIIS, IIS ASP\[.]NET)). _402 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2025-55182 (React Server Components remote code execution (React2Shell)). _392 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2021-44228 (Log4Shell). _297 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2026-96652 (Plex Media Server SSRF via /player/timeline protocol parameter). _191 attempts in this period, listed by CISA as exploited in the wild._
-- Patch or take offline anything affected by CVE-2021-41773 (Apache httpd path traversal). _127 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2026-142748 (Microsoft .NET Framework Remote Code Execution (NemesIIS, IIS ASP\[.]NET)). _528 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2017-9841 (PHPUnit eval-stdin remote code execution). _462 attempts in this period, listed by CISA as exploited in the wild._
+- Patch or take offline anything affected by CVE-2025-55182 (React Server Components remote code execution (React2Shell)). _384 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2021-44228 (Log4Shell). _277 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2026-96652 (Plex Media Server SSRF via /player/timeline protocol parameter). _144 attempts in this period, listed by CISA as exploited in the wild._
+- Patch or take offline anything affected by CVE-2021-41773 (Apache httpd path traversal). _123 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
+- Patch or take offline anything affected by CVE-2020-11547 (PRTG Network Monitor information disclosure). _92 attempts in this period._
 - Patch or take offline anything affected by CVE-2025-31324 (SAP NetWeaver Visual Composer file upload). _90 attempts in this period, listed by CISA as exploited in the wild, known ransomware use._
-- Patch or take offline anything affected by CVE-2020-11547 (PRTG Network Monitor information disclosure). _89 attempts in this period._
-- Patch or take offline anything affected by CVE-2018-10561 (GPON router authentication bypass). _74 attempts in this period, listed by CISA as exploited in the wild._
+- Patch or take offline anything affected by CVE-2018-10561 (GPON router authentication bypass). _73 attempts in this period, listed by CISA as exploited in the wild._
 - Patch or take offline anything affected by CVE-2016-20016 (MVPower DVR TV-7104HE unauthenticated command execution via /shell). _60 attempts in this period._
 
 ## Method and limits
