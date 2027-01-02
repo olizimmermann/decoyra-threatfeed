@@ -7,7 +7,7 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon",
-  "sessions": 4355,
+  "sessions": 3992,
   "spread": "many",
   "sources": 156,
   "first_seen": 1794587120.3943331,
@@ -26,7 +26,7 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > miner > cron-persistence > cleanup > upload",
-  "sessions": 899,
+  "sessions": 859,
   "spread": "many",
   "sources": 155,
   "first_seen": 1794587120.9928033,
@@ -43,11 +43,11 @@
    "cleanup"
   ],
   "pattern": "shell-recon > miner > ssh-key-persistence > cron-persistence > cleanup",
-  "sessions": 477,
+  "sessions": 558,
   "spread": "many",
-  "sources": 60,
+  "sources": 64,
   "first_seen": 1794597010.407541,
-  "last_seen": 1798845577.691742,
+  "last_seen": 1798870897.732783,
   "tags": []
  },
  {
@@ -79,11 +79,11 @@
    "cleanup"
   ],
   "pattern": "shell-recon > cleanup",
-  "sessions": 118,
+  "sessions": 117,
   "spread": "many",
   "sources": 131,
   "first_seen": 1794749835.0565763,
-  "last_seen": 1798840994.0192034,
+  "last_seen": 1798867603.7508597,
   "tags": []
  },
  {
@@ -116,11 +116,11 @@
    "upload"
   ],
   "pattern": "shell-recon > shell-download > upload",
-  "sessions": 54,
+  "sessions": 55,
   "spread": "many",
   "sources": 2,
   "first_seen": 1794668563.625231,
-  "last_seen": 1798845231.025591,
+  "last_seen": 1798858070.801811,
   "tags": []
  },
  {
@@ -130,11 +130,11 @@
    "account-change"
   ],
   "pattern": "shell-recon > account-change",
-  "sessions": 44,
+  "sessions": 41,
   "spread": "many",
   "sources": 51,
   "first_seen": 1794740676.111122,
-  "last_seen": 1798823435.491042,
+  "last_seen": 1798852217.3112354,
   "tags": []
  },
  {
@@ -164,11 +164,11 @@
    "upload"
   ],
   "pattern": "ssh-key-persistence > shell-recon > account-change > shell-recon > cron-persistence > shell-recon > upload",
-  "sessions": 27,
+  "sessions": 29,
   "spread": "many",
   "sources": 377,
   "first_seen": 1794588916.0919945,
-  "last_seen": 1798846008.7881439,
+  "last_seen": 1798867508.0661864,
   "tags": []
  },
  {
@@ -194,8 +194,8 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > shell-download > shell-recon",
-  "sessions": 15,
-  "spread": "many",
+  "sessions": 13,
+  "spread": "several",
   "sources": 28,
   "first_seen": 1794607220.8561993,
   "last_seen": 1798333298.8224735,
@@ -213,7 +213,7 @@
    "shell-recon"
   ],
   "pattern": "shell-recon > shell-download > shell-recon > shell-download > shell-recon > shell-download > shell-recon",
-  "sessions": 11,
+  "sessions": 10,
   "spread": "several",
   "sources": 4,
   "first_seen": 1798243432.3609421,
@@ -342,8 +342,8 @@
    "upload"
   ],
   "pattern": "botnet-check > shell-recon > upload",
-  "sessions": 6,
-  "spread": "many",
+  "sessions": 4,
+  "spread": "several",
   "sources": 28,
   "first_seen": 1794770834.012411,
   "last_seen": 1798748664.2940202,
@@ -524,17 +524,19 @@
   "tags": []
  },
  {
-  "id": 565553,
+  "id": 568158,
   "stages": [
-   "botnet-check",
-   "shell-recon"
+   "shell-recon",
+   "ssh-key-persistence",
+   "account-change",
+   "upload"
   ],
-  "pattern": "botnet-check > shell-recon",
+  "pattern": "shell-recon > ssh-key-persistence > account-change > upload",
   "sessions": 1,
   "spread": "one",
   "sources": 1,
-  "first_seen": 1798834505.8099046,
-  "last_seen": 1798834507.958831,
+  "first_seen": 1798870874.9767914,
+  "last_seen": 1798870929.344622,
   "tags": []
  }
 ]
